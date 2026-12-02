@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caso de estudio: Micopiloto APP | Sebastián González</title>
+  <link rel="stylesheet" href="dist/output.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="shortcut icon" sizes="57x57" href="apple-icon-57x57.png?v=2">
+  <link rel="shortcut icon" sizes="60x60" href="apple-icon-60x60.png?v=2">
+  <link rel="shortcut icon" sizes="72x72" href="apple-icon-72x72.png?v=2">
+  <link rel="shortcut icon" sizes="76x76" href="apple-icon-76x76.png?v=2">
+  <link rel="shortcut icon" sizes="114x114" href="apple-icon-114x114.png?v=2">
+  <link rel="shortcut icon" sizes="120x120" href="apple-icon-120x120.png?v=2">
+  <link rel="shortcut icon" sizes="144x144" href="apple-icon-144x144.png?v=2">
+  <link rel="shortcut icon" sizes="152x152" href="apple-icon-152x152.png?v=2">
+  <link rel="shortcut icon" sizes="180x180" href="apple-icon-180x180.png?v=2">
+  <link rel="shortcut icon" type="image/png" sizes="192x192" href="android-icon-192x192.png?v=2">
+  <link rel="shortcut icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+  <link rel="shortcut icon" type="image/png" sizes="96x96" href="favicon-96x96.png?v=2">
+  <link rel="shortcut icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
+  <link rel="manifest" href="manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+</head>
+<body class="antialiased background-index">
+
+  <!-- Header simple -->
+  <div class="absolute right-5 top-5 pl-5">
+    <a href="./index.html" class="mr-2">
+      <span class="font-fragment-glare font-bold text-white text-lg hover:bg-stone-200 transition-all duration-300 rounded-lg px-2 py-2">
+        ← Volver al inicio
+      </span>
+    </a>
+  </div>
+
+  <main class="container max-w-4xl mx-auto px-5 pt-24 md:pt-32 pb-20">
+
+    <!-- HERO DEL CASO -->
+    <div class="text-center mb-16 md:mb-24">
+      <span class="inline-block px-3 py-1 mb-4 text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider bg-orange-100 rounded-full">
+        Caso de estudio · App móvil
+      </span>
+      <h1 class="font-fragment-glare font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-700 to-orange-400 text-3xl md:text-5xl leading-tight mb-6">
+        Micopiloto APP
+      </h1>
+      <p class="text-slate-600 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+        App móvil nativa (iOS y Android) para conductores: carga de combustible, descuentos en estanque y gestión de beneficios Enex.
+      </p>
+      <p class="text-slate-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed mt-4">
+        Construcción desde cero: design system, flujos de UX, voz y tono, y coordinación con equipos de desarrollo y gerencia.
+      </p>
+    </div>
+
+    <!-- META DEL PROYECTO -->
+    <section class="grid md:grid-cols-4 gap-6 mb-16 md:mb-24 border-b-2 border-slate-200 pb-8">
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-400 uppercase tracking-wider mb-1">Producto</p>
+        <p class="text-slate-800 font-medium">App móvil para conductores / Automotriz</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-400 uppercase tracking-wider mb-1">Contexto</p>
+        <p class="text-slate-800 font-medium">App nativa iOS y Android · Enex (Chile)</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-400 uppercase tracking-wider mb-1">Rol</p>
+        <p class="text-slate-800 font-medium">Product Designer · Construcción desde cero</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-400 uppercase tracking-wider mb-1">Año</p>
+        <p class="text-slate-800 font-medium">2023</p>
+      </div>
+    </section>
+
+    <!-- 1. RESUMEN GENERAL -->
+    <section class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">1. Resumen general</h2>
+      <div class="prose prose-slate max-w-none">
+        <p class="mb-4 leading-relaxed">Micopiloto es una app móvil nativa para conductores que permite cargar combustible, obtener descuentos en el estanque y gestionar beneficios de Enex. Trabajé en su construcción desde la célula de Micopiloto dentro de IONIX. Cuando me hice cargo del proyecto a principios de 2023, no existía nada: no había design system, ni definiciones de diseño, ni voz y tono, ni flujos claros construidos.</p>
+        <p class="mb-4 leading-relaxed">El desafío fue construir una app desde cero para dos plataformas (iOS y Android) por separado, asegurando consistencia en la experiencia y fluidez en los flujos de usuario.</p>
+      </div>
+    </section>
+
+    <!-- 2. LO QUE SE HIZO -->
+    <section class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">2. Construcción desde cero</h2>
+      <div class="space-y-6">
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <i class="fa-solid fa-info"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Design System desde cero</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Primero construí el design system para establecer las bases visuales y de componentes antes de diseñar cualquier pantalla.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <i class="fa-solid fa-info"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Flujos de UX</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Diseñé los flujos de usuario basados en buenas prácticas de experiencia de usuario, adaptados a cada plataforma móvil.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <i class="fa-solid fa-info"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Voz y tono</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Definí la voz y tono del producto para que la comunicación con el usuario fuera coherente en toda la app.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <i class="fa-solid fa-info"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">App nativa iOS y Android</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Todo fue diseñado para iOS y Android de forma separada, respetando las particularidades de cada plataforma.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COORDINACIÓN -->
+    <section class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">3. Coordinación con equipos</h2>
+      <div class="space-y-6">
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <i class="fa-solid fa-info"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Comunicación con desarrolladores</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Inicié sesiones de comunicación con los developers de iOS y Android para asegurar que los diseños fueran técnicamente viables y se implementaran correctamente.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <i class="fa-solid fa-info"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Reuniones con gerencia de Enex</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Tuve reuniones recurrentes con la gerencia de Enex para tomar requerimientos y proponer mejoras en los flujos de la app.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMÁGENES -->
+    <section class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">4. Capturas del proyecto</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center min-h-[320px]">
+          <img src="src/img/mic/app_devices-472107255.png" alt="Micopiloto APP en dispositivos móviles" class="w-full h-full object-contain p-4">
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center min-h-[320px]">
+          <img src="src/img/mic/btn-banco.png" alt="Botón de banco Micopiloto" class="w-full h-full object-contain p-4">
+        </div>
+      </div>
+    </section>
+
+    <div class="text-center mt-16 md:mt-20 pt-8 border-t-2 border-slate-200">
+      <p class="text-slate-600 text-sm md:text-base leading-relaxed max-w-2xl mx-auto mb-6">
+        Con este trabajo, Micopiloto pasó de no tener nada definido a contar con una app móvil nativa funcional, con design system propio, flujos claros y voz de marca coherente, lista para ser usada por conductores de Enex.
+      </p>
+      <a href="./index.html" class="inline-flex items-center gap-2 font-fragment-glare font-semibold text-red-700 hover:text-orange-600 transition-colors">
+        <i class="fa-solid fa-arrow-left"></i> Ver otros proyectos
+      </a>
+    </div>
+
+  </main>
+
+</body>
+</html>

@@ -3,12 +3,12 @@ module.exports = {
   theme: {
     extend: {
       fontFamily:{
-        sans: ['Manrope', 'sans-serif'],
-        'koulen':['Manrope', 'sans-serif'],
-        // 'custom':['Open Sans', 'sans-serif'],
-        "fragment-glare": ["Manrope", "sans-serif"],
-        "fragment-text": ["Manrope", "sans-serif"],
-        "fragment-sans": ["Manrope", "sans-serif"]
+        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        'koulen':['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        "fragment-glare": ["Inter", 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        "fragment-text": ["Inter", 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        "fragment-sans": ["Inter", 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        "switzer": ["Switzer", 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif']
       },
       colors: {
         negroColor: 'hsl(0, 0%, 4%)',

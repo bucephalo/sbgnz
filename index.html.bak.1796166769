@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Hotjar Tracking Code for my site -->
+  <script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:3177466,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Sebastián González</title>
+  <link rel="stylesheet" href="dist/output.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tw-elements/dist/css/index.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/flowbite@1.5.3/dist/flowbite.min.css" />
+
+  <!-- <script src="./main.js"></script> -->
+  <!-- <link rel="shortcut icon" href="myIcon.ico?v=2" type="image/x-icon"> -->
+  <!-- <link rel="icon" href="myIcon.ico?v=2" type="image/x-icon"> -->
+
+  <link rel="shortcut icon" sizes="57x57" href="apple-icon-57x57.png?v=2">
+  <link rel="shortcut icon" sizes="60x60" href="apple-icon-60x60.png?v=2">
+  <link rel="shortcut icon" sizes="72x72" href="apple-icon-72x72.png?v=2">
+  <link rel="shortcut icon" sizes="76x76" href="apple-icon-76x76.png?v=2">
+  <link rel="shortcut icon" sizes="114x114" href="apple-icon-114x114.png?v=2">
+  <link rel="shortcut icon" sizes="120x120" href="apple-icon-120x120.png?v=2">
+  <link rel="shortcut icon" sizes="144x144" href="apple-icon-144x144.png?v=2">
+  <link rel="shortcut icon" sizes="152x152" href="apple-icon-152x152.png?v=2">
+  <link rel="shortcut icon" sizes="180x180" href="apple-icon-180x180.png?v=2">
+  <link rel="shortcut icon" type="image/png" sizes="192x192" href="android-icon-192x192.png?v=2">
+  <link rel="shortcut icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+  <link rel="shortcut icon" type="image/png" sizes="96x96" href="favicon-96x96.png?v=2">
+  <link rel="shortcut icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
+  <link rel="manifest" href="manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+</head>
+
+<body class="antialiased background-index">
+  
+  <!-- !Header -->
+  <div class="absolute right-5 top-5 pl-5">
+    <!-- Botón Index -->
+    <a class="mr-2" href="./index.html">
+        <span class="
+        font-fragment-glare
+        font-bold
+        text-white
+        text-lg
+        hover:bg-stone-200
+        transition-all 
+        duration-300
+        rounded-lg
+        px-2
+        py-2
+        ">
+        Inicio
+        </span>
+    </a>
+    <!-- Botón Portafolio -->
+    <!-- <a class="mr-2" href="./portafolio.html">
+        <span class="
+        font-fragment-glare
+        font-bold
+        text-white
+        text-lg
+        hover:bg-stone-200
+        transition-all 
+        duration-300
+        rounded-lg
+        px-2
+        py-2
+        ">
+        Portafolio 💼
+        </span>
+    </a> -->
+    <!-- Botón Contacto -->
+    <a class="mr-2" href="./contacto.html">
+        <span class="
+        font-fragment-glare
+        font-bold
+        text-white
+        text-lg
+        hover:bg-stone-200
+        transition-all 
+        duration-300
+        rounded-lg
+        px-2
+        py-2
+        ">
+        Contacto
+        </span>
+    </a>
+  </div>
+
+<!-- <div class="max-w-xl w-full bg-slate-300 rounded-md">
+  <div class="flex justify-center flex-col gap-5 p-4
+  ">
+
+    <div class="relative w-100 flex justify-center mb-5">
+      <img class="w-36" src="./src/img/amicar/ami-logo.svg" alt="">
+    </div>
+
+    <div class="">
+
+      <p class="text-2xl font-bold">Simula tu crédito</p>
+
+    </div>
+
+    <div class="bg-slate-100 p-5 rounded-lg">
+      <div class="flex">
+
+        <div class="flex flex-col flex-auto gap-2">
+          <span class="font-bold text-xl" >Hyundai Tucson</span>
+          <span for="">2010 • Usado</span>
+          <div class="my-2">
+            <span class="font-semibold text-lg bg-green-300 p-2 rounded-lg">$10.000.000</span>
+          </div>
+          <a href="" class="underline">Más detalles</a>
+        </div>
+
+        <div class="">
+          <img class="w-36 h-auto" src="./src/img/hyundai.png" alt="">
+        </div>
+      </div>
+    </div>
+
+    <div class="relative mb-3">
+      <input
+        type="email"
+        class="bg-white peer m-0 block h-[58px] w-full rounded border border-solid border-neutral-300 bg-transparent bg-clip-padding px-3 py-4 text-base font-normal leading-tight text-neutral-700 transition duration-200 ease-linear placeholder:text-transparent focus:border-primary focus:pb-[0.625rem] focus:pt-[1.625rem] focus:text-neutral-700 focus:outline-none peer-focus:text-primary dark:border-neutral-600 dark:text-neutral-200 dark:focus:border-primary dark:peer-focus:text-primary [&:not(:placeholder-shown)]:pb-[0.625rem] [&:not(:placeholder-shown)]:pt-[1.625rem]"
+        id="floatingInput"
+        placeholder="name@example.com" />
+      <label
+        for="floatingInput"
+        class="pointer-events-none absolute left-0 top-0 origin-[0_0] border border-solid border-transparent px-3 py-4 text-neutral-500 transition-[opacity,_transform] duration-200 ease-linear peer-focus:-translate-y-2 peer-focus:translate-x-[0.15rem] peer-focus:scale-[0.85] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-translate-y-2 peer-[:not(:placeholder-shown)]:translate-x-[0.15rem] peer-[:not(:placeholder-shown)]:scale-[0.85] motion-reduce:transition-none dark:text-neutral-800 dark:peer-focus:text-primary"
+        >Doy un pie de</label
+      >
+    </div>
+
+    <div class="relative mb-3">
+      <input
+        type="email"
+        class="bg-white peer m-0 block h-[58px] w-full rounded border border-solid border-neutral-300 bg-transparent bg-clip-padding px-3 py-4 text-base font-normal leading-tight text-neutral-700 transition duration-200 ease-linear placeholder:text-transparent focus:border-primary focus:pb-[0.625rem] focus:pt-[1.625rem] focus:text-neutral-700 focus:outline-none peer-focus:text-primary dark:border-neutral-600 dark:text-neutral-200 dark:focus:border-primary dark:peer-focus:text-primary [&:not(:placeholder-shown)]:pb-[0.625rem] [&:not(:placeholder-shown)]:pt-[1.625rem]"
+        id="floatingInput"
+        placeholder="name@example.com" />
+      <label
+        for="floatingInput"
+        class="pointer-events-none absolute left-0 top-0 origin-[0_0] border border-solid border-transparent px-3 py-4 text-neutral-500 transition-[opacity,_transform] duration-200 ease-linear peer-focus:-translate-y-2 peer-focus:translate-x-[0.15rem] peer-focus:scale-[0.85] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-translate-y-2 peer-[:not(:placeholder-shown)]:translate-x-[0.15rem] peer-[:not(:placeholder-shown)]:scale-[0.85] motion-reduce:transition-none dark:text-neutral-800 dark:peer-focus:text-primary"
+        >Ingresa el número de cuotas</label
+      >
+    </div>
+
+    <button
+      type="button"
+      data-te-ripple-init
+    data-te-ripple-color="light"
+      class="inline-block rounded bg-slate-700 px-7 pb-2.5 pt-3 text-sm font-medium uppercase leading-normal text-white shadow-[0_4px_9px_-4px_#3b71ca] transition duration-150 ease-in-out hover:bg-primary-600 hover:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.3),0_4px_18px_0_rgba(59,113,202,0.2)] focus:bg-slate-800 focus:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.3),0_4px_18px_0_rgba(59,113,202,0.2)] focus:outline-none focus:ring-0 active:bg-primary-700 active:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.3),0_4px_18px_0_rgba(59,113,202,0.2)] dark:shadow-[0_4px_9px_-4px_rgba(59,113,202,0.5)] dark:hover:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.2),0_4px_18px_0_rgba(59,113,202,0.1)] dark:focus:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.2),0_4px_18px_0_rgba(59,113,202,0.1)] dark:active:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.2),0_4px_18px_0_rgba(59,113,202,0.1)]">
+      Simular
+    </button>
+
+  </div>
+</div> -->
+  
+  <!--INDEX-->
+  <div class="mt-24 flex justify-center px-5">
+    <div class="container max-w-3xl pt-5">
+      <div class="flex flex-col items-center text-center">
+        <img
+        src="src/img/sbgnz.png"
+        class="rounded-full
+        w-14 
+        h-14"
+        alt="Avatar"
+        />
+        <!-- <span class="text-md mt-2 text-white font-koulen font-regular">
+          Product designer
+        </span> -->
+        <div class="flex flex-md-row mx-3 flex-wrap justify-center gap-2 md:gap-3">
+          <p class="text-md mt-2 text-white font-koulen font-regular">
+            Product Designer
+          </p>
+          <p class="mt-2 text-white font-koulen font-regular">
+            ·
+          </p>
+          <p class="mt-2 text-white font-koulen font-regular">
+            AI First
+          </p>
+          <p class="mt-2 text-white font-koulen font-regular">
+            ·
+          </p>
+          <p class="mt-2 text-white font-koulen font-regular">
+            UX Research
+          </p>
+          <p class="mt-2 text-white font-koulen font-regular">
+            ·
+          </p>
+          <p class="mt-2 text-white font-koulen font-regular">
+            UX Writer
+          </p>
+
+                        <!--
+            <span class="text-md mt-2 text-white font-koulen font-regular">
+              Product designer
+            </span>
+            <span class="text-md -mt-1 text-white font-koulen font-regular">
+              Prototyper
+            </span>
+            <span class="text-md -mt-1 text-white font-koulen font-regular">
+              AI applied to User Research
+            </span>
+            <span class="text-md -mt-1 text-white font-koulen font-regular">
+              Entrepreneur
+            </span>
+            <span class="text-md -mt-1 text-white font-koulen font-regular">
+              UX Writing
+            </span>
+            -->
+        </div>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-center gap-5 mt-6">
+        <div class="w-full p-2 md:p-5 text-justify">
+          <div class="w-full">
+            <!-- <span class="font-light -mt-1 text-white text-md font-fragment-glare">
+              Diseñador web con conocimientos en  usuario (UX) e interfaz de usuario (UI)
+            </span> -->
+            <!-- <span class="
+              font-fragment-glare
+              font-extrabold 
+              text-transparent 
+              text-md 
+              md:text-xl  
+              bg-clip-text 
+              bg-gradient-to-l
+            
+            ">
+              Sebastián.
+            </span> -->
+            <span class="
+              font-fragment-glare
+              font-extrabold 
+              text-transparent
+              text-md 
+              md:text-xl  
+              bg-clip-text 
+              bg-gradient-to-l
+            from-orange-500 
+            to-orange-900
+            ">
+              Santiago, Chile.
+            </span>
+            <span class="
+            text-white 
+              text-md 
+              md:text-xl 
+              font-fragment-glare">
+                Soy Sebastián, Product Designer con más de 7 años de experiencia en fintech y salud. He diseñado backoffices, pagos recurrentes, onboardings y sistemas de agendamiento, siempre con foco en el usuario.              <br>
+                Cuestiono el propósito de cada funcionalidad, decido con datos y pruebas de usabilidad, y uso IA para investigar más rápido, explorar ideas y definir la voz de cada producto.              <br>
+            </span>         
+          </div>
+        </div>
+        <!-- <div class="mt-0 max-w-md p-1 md:p-5 flex align-self-center">
+          <div class="grid md:grid-cols-1 sm:grid-cols-6 gap-5">
+            <div>
+              <img class="w-12 md:w-16" src="./src/img/logos/img_1.png" alt="tailwindcss logo">
+            </div>
+            <div>
+              <img class="w-12 md:w-16" src="./src/img/logos/img_2.png" alt="bootstrap logo">
+            </div>
+            <div>
+              <img class="w-12 md:w-16" src="./src/img/logos/img_5.png" alt="primeng logo">
+            </div>
+            <div>
+              <img class="w-12 md:w-16" src="./src/img/logos/img_8.png" alt="figma logo">
+            </div>
+            <div>
+              <img class="w-12 md:w-16" src="./src/img/logos/claude.png" alt="claude logo">
+            </div>
+            <div>
+              <img class="w-12 md:w-16" src="./src/img/logos/img_9.png" alt="hotjar logo">
+            </div>
+          </div> -->
+          
+        </div>
+        <section class="bg-[#f5f2ee] py-8 md:py-10 w-full" aria-label="Áreas de experiencia">
+    <div class="mx-auto grid max-w-5xl grid-cols-1 gap-6 px-5 md:grid-cols-3 md:gap-5">
+      <article class="border-t-2 border-slate-500 pt-4">
+        <h2 class="text-base font-semibold text-slate-800">Research y datos</h2>
+        <p class="mt-2 text-sm leading-[1.55] text-slate-600">
+          Entrevistas, análisis heurístico y pruebas con Maze y Useberry. Métricas de comportamiento con Hotjar y Posthog.
+        </p>
+      </article>
+      <article class="border-t-2 border-slate-500 pt-4">
+        <h2 class="text-base font-semibold text-slate-800">Design Systems</h2>
+        <p class="mt-2 text-sm leading-[1.55] text-slate-600">
+          Componentes, tokens y atomic design. Mobile first, bien documentado y pixel perfect.
+        </p>
+      </article>
+      <article class="border-t-2 border-slate-500 pt-4">
+        <h2 class="text-base font-semibold text-slate-800">IA y prototipado</h2>
+        <p class="mt-2 text-sm leading-[1.55] text-slate-600">
+          Prototipos en HTML/CSS, Angular, Vue e Ionic. Claude, Figma AI y Mistral para acelerar el proceso.
+        </p>
+      </article>
+    </div>
+  </section>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <!-- <div class="flex justify-center px-5 mt-24 md:mt-48">
+    <div class="container max-w-3xl">
+      <div class="flex flex-col md:flex-row items-center gap-5">
+        <div class="relative flex flex-col md:flex-row w-full justify-center items-center md:items-start">
+          <div class="absolute -z-10 top-36 opacity-10 rotate-90">
+            <img class="w-96" src="./src/img/fondo-gloom.svg" alt="">
+          </div>
+          <div class="relative max-w-md md:w-7/12 order-last md:order-first mt-5 md:mt-0">
+            <div class="hidden md:block">
+              <div class="flex justify-center">
+                <img class="max-w-xs " src="./src/img/smart_screen.png" alt="smartphone app">
+              </div>
+            </div>
+            <div class="relative md:hidden flex justify-center">
+              <img class="w-44" src="./src/img/smart_mobile.png" alt="smartphone app">
+            </div>
+          </div>
+          <div class="max-w-md md:w-5/12 order-first md:order-last md:self-start">
+            <div class="px-2 md:px-5 md:pt-10">
+              <span class="
+                text-white 
+                  text-md 
+                  md:text-xl 
+                  font-fragment-glare
+                  text-justify">
+                  <br>
+                  Maquetas para aplicaciones móbiles creadas en Figma.
+                  <br>
+                  Responsive.
+                </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+  <!-- <div class="flex justify-center px-5 mt-20 md:mt-44">
+    <div class="container max-w-3xl">
+      <div class="flex flex-col items-center gap-3">
+        <div class="relative max-w-md md:w-10/12">
+          <div class="hidden md:block w-96 h-96 bg-[#1c1f1b] absolute -z-10 rounded-full"></div>
+          <div class="block md:hidden w-72 h-72 bg-[#1c1f1b] absolute -z-10 rounded-full"></div>
+          <div class="px-2 md:px-5 pt-0 md:pt-10">
+            <span
+              class="
+            text-white 
+              text-md 
+              md:text-xl 
+              font-fragment-glare
+              text-justify">
+              Aplicaciones web construidas según los requisitos del cliente y aplicando las mejores prácticas de experiencia de usuario.
+              Cuidado de los aspectos visuales. Clean design y pixel perfect. Constante análisis heurístico.
+            </span>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row w-full justify-center items-center md:items-start">
+          <img class="w-full max-w-md md:max-w-xl -mt-12" src="./src/img/clinicas.png" alt="">
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+  <!-- <div class="flex justify-center px-5 mt-36 md:mt-48">
+    <div class="container max-w-3xl">
+      <div class="flex flex-col items-center gap-3">
+        <div class="relative max-w-md md:w-10/12">
+          <div class="absolute -z-10 -top-12 opacity-10 rotate-90">
+            <img class="w-96" src="./src/img/fondo-gloom.svg" alt="">
+          </div>
+          <div class="px-2 md:px-5 pt-0">
+            <span
+              class="
+            text-white 
+              text-md 
+              md:text-xl 
+              font-fragment-glare
+              text-justify">
+              Experiencia en construcción de Design Systems desde cero.
+              Variables, paleta de colores, iconos. Producto robusto y escalable que se comunica eficazmente con desarrollo.
+            </span>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row w-full justify-center items-center md:items-start mt-14">
+          <img class="w-full max-w-md md:max-w-xl -mt-12" src="./src/img/figma-frame_1.png" alt="">
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+  <!-- <div class="flex justify-center px-5 mt-20 md:mt-56 pb-20">
+    <div class="container max-w-3xl">
+      <div class="flex flex-col md:flex-row items-center gap-5">
+        <div class="relative flex flex-col md:flex-row w-full justify-center items-center md:items-start">
+          <div class="hidden md:block w-96 h-24 top-2/4 left-0 bg-[#1c1f1b] absolute -z-10"></div>
+          <div class="block md:hidden h-72 w-24 bg-[#1c1f1b] top-0 absolute -z-10"></div>
+          <div class="max-w-md md:w-5/12 md:self-start">
+            <div class="px-2 md:px-5 pt-0 md:pt-10">
+              <span class="
+                text-white 
+                  text-md 
+                  md:text-xl 
+                  font-fragment-glare
+                  text-justify">
+                  Creación de logotipos, iconos, vectores e imágenes PNG/SVG/JPG en Illustrator y Photoshop.
+                  Construcción de paleta de colores, fonts, etc.
+                </span>
+            </div>
+            <div class="px-2 md:px-5 pt-5 flex flex-row gap-5">
+              <img class="w-10 h-10 border border-white rounded-lg" src="./src/img/ia-logo.png" alt="">
+              <img class="w-10 h-10 border border-white rounded-lg" src="./src/img/ps-logo.png" alt="">
+            </div>
+          </div>
+          <div class="relative max-w-md md:w-7/12 mt-5 md:mt-14">
+            <div class="hidden md:block">
+              <div class="flex justify-center">
+                <img class="w-96 rotate-90" src="./src/img/paleta.png" alt="palette">
+              </div>
+            </div>
+            <div class="relative md:hidden flex justify-center mt-6">
+              <img class="w-80" src="./src/img/paleta.png" alt="palette">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+  <div class="max-w-3xl mt-24 mx-auto md:p-5">
+                <!-- PROYECTOS: TARJETAS -->
+        <div class="max-w-xl mx-auto">
+            <span class="
+                font-fragment-glare
+                text-transparent 
+                font-semibold
+                text-2xl 
+                md:text-4xl
+                bg-clip-text 
+                bg-gradient-to-r 
+                from-red-700 
+                to-orange-400
+            ">
+            Proyectos relevantes
+            </span>
+            <p class="text-slate-600 mt-4 max-w-2xl mx-auto text-center leading-relaxed">
+              Selección de casos de estudio en fintech, salud, educación y agendamiento. Haz clic en cualquier proyecto para ver el proceso completo, la investigación y los resultados.
+            </p>
+        </div>
+
+        <div class="mt-16 md:mt-24 mx-auto px-5">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+                <!-- Tarjeta Ionix -->
+                <a href="./ionix-payments.html" class="block group">
+                    <div class="bg-slate-100 rounded-2xl overflow-hidden border border-slate-200 hover:border-orange-400 hover:shadow-lg transition-all duration-300">
+                        <div class="h-48 overflow-hidden">
+                            <img src="src/img/portafolio-1/Ipayments-1.png" alt="Ionix Payments - Pantalla de registro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider">Fintech · 2024-2026</span>
+                                <span class="text-xs font-fragment-glare font-semibold text-slate-400">Product Designer</span>
+                            </div>
+                            <h3 class="font-fragment-glare font-bold text-slate-800 text-lg md:text-xl mb-3 leading-tight group-hover:text-red-700 transition-colors">Ionix Payments — Pasarela de pagos</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed line-clamp-3">Rediseño de punta a punta: design system desde cero, flujos de onboarding, checkouts y backoffice para fintech.</p>
+                            <div class="flex items-center gap-2 text-xs font-fragment-glare font-semibold text-red-700">
+                                <span>Ver caso de estudio &rarr;</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Tarjeta Agéndika -->
+                <a href="#" class="block group">
+                    <div class="bg-slate-100 rounded-2xl overflow-hidden border border-slate-200 hover:border-orange-400 hover:shadow-lg transition-all duration-300">
+                        <div class="h-48 overflow-hidden flex items-center justify-center">
+                            <span class="text-slate-400 text-sm font-fragment-glare">Imagen del proyecto</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider">Salud · 2025</span>
+                                <span class="text-xs font-fragment-glare font-semibold text-slate-400">Product Designer</span>
+                            </div>
+                            <h3 class="font-fragment-glare font-bold text-slate-800 text-lg md:text-xl mb-3 leading-tight group-hover:text-red-700 transition-colors">Agéndika — Sistema de agendamiento</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed line-clamp-3">Sistema de agendamiento para profesionales con integración de IA para crear citas y resolver dudas de clientes. En producción en agendika.cl.</p>
+                            <div class="flex items-center gap-2 text-xs font-fragment-glare font-semibold text-red-700">
+                                <span>Ver caso de estudio &rarr;</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Tarjeta Apoderados -->
+                <a href="#" class="block group">
+                    <div class="bg-slate-100 rounded-2xl overflow-hidden border border-slate-200 hover:border-orange-400 hover:shadow-lg transition-all duration-300">
+                        <div class="h-48 overflow-hidden">
+                            <img src="src/img/portafolio-1/portafolio-img_1.png" alt="App apoderados - Mobile" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider">Educación · 2021</span>
+                                <span class="text-xs font-fragment-glare font-semibold text-slate-400">Product Designer</span>
+                            </div>
+                            <h3 class="font-fragment-glare font-bold text-slate-800 text-lg md:text-xl mb-3 leading-tight group-hover:text-red-700 transition-colors">App móvil para apoderados</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed line-clamp-3">App para que padres sigan notas, asistencia y anotaciones de sus hijos. MVP en Angular + Ionic con alertas de IA.</p>
+                            <div class="flex items-center gap-2 text-xs font-fragment-glare font-semibold text-red-700">
+                                <span>Ver caso de estudio &rarr;</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Tarjeta Profesores -->
+                <a href="#" class="block group">
+                    <div class="bg-slate-100 rounded-2xl overflow-hidden border border-slate-200 hover:border-orange-400 hover:shadow-lg transition-all duration-300">
+                        <div class="h-48 overflow-hidden flex items-center justify-center">
+                            <span class="text-slate-400 text-sm font-fragment-glare">Imagen del proyecto</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider">Educación · 2022</span>
+                                <span class="text-xs font-fragment-glare font-semibold text-slate-400">Product Designer</span>
+                            </div>
+                            <h3 class="font-fragment-glare font-bold text-slate-800 text-lg md:text-xl mb-3 leading-tight group-hover:text-red-700 transition-colors">App web para profesores</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed line-clamp-3">Sistema web para que profesores y directores gestionen alumnos, asignaturas y calificaciones de una app institucional.</p>
+                            <div class="flex items-center gap-2 text-xs font-fragment-glare font-semibold text-red-700">
+                                <span>Ver caso de estudio &rarr;</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Tarjeta Interclínicas -->
+                <a href="#" class="block group">
+                    <div class="bg-slate-100 rounded-2xl overflow-hidden border border-slate-200 hover:border-orange-400 hover:shadow-lg transition-all duration-300">
+                        <div class="h-48 overflow-hidden flex items-center justify-center">
+                            <span class="text-slate-400 text-sm font-fragment-glare">Imagen del proyecto</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider">Salud · 2020</span>
+                                <span class="text-xs font-fragment-glare font-semibold text-slate-400">Product Designer</span>
+                            </div>
+                            <h3 class="font-fragment-glare font-bold text-slate-800 text-lg md:text-xl mb-3 leading-tight group-hover:text-red-700 transition-colors">Agenda Interclínicas</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed line-clamp-3">Agenda web para que pacientes de Red Interclínicas concierten citas con profesionales. En producción desde 2020.</p>
+                            <div class="flex items-center gap-2 text-xs font-fragment-glare font-semibold text-red-700">
+                                <span>Ver caso de estudio &rarr;</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+<script src="https://unpkg.com/flowbite@1.5.3/dist/flowbite.js"></script>
+
+</body>
+</html>
