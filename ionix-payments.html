@@ -5,9 +5,29 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Caso de estudio: Ionix Payments | Sebastián González</title>
+  <meta name="description" content="Caso de estudio de Ionix Payments: rediseño de pasarela de pagos, onboarding y checkout, con +30 % en conversión de onboarding.">
+  <link rel="canonical" href="https://www.sbgnz.cl/ionix-payments.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Sebastián González">
+  <meta property="og:title" content="Caso de estudio: Ionix Payments | Sebastián González">
+  <meta property="og:description" content="Caso de estudio de Ionix Payments: rediseño de pasarela de pagos, onboarding y checkout, con +30 % en conversión de onboarding.">
+  <meta property="og:url" content="https://www.sbgnz.cl/ionix-payments.html">
+  <meta property="og:image" content="https://www.sbgnz.cl/src/img/ionixpayments/Ipayments-1.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Caso de estudio: Ionix Payments | Sebastián González">
+  <meta name="twitter:description" content="Caso de estudio de Ionix Payments: rediseño de pasarela de pagos, onboarding y checkout, con +30 % en conversión de onboarding.">
+  <meta name="twitter:image" content="https://www.sbgnz.cl/src/img/ionixpayments/Ipayments-1.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="src/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="dist/output.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="shortcut icon" sizes="57x57" href="apple-icon-57x57.png?v=2">
   <link rel="shortcut icon" sizes="60x60" href="apple-icon-60x60.png?v=2">
   <link rel="shortcut icon" sizes="72x72" href="apple-icon-72x72.png?v=2">
@@ -29,13 +49,13 @@
 <body class="antialiased background-index">
 
   <!-- Header simple -->
-  <div class="absolute right-5 top-5 pl-5">
+  <header class="absolute right-5 top-5 pl-5">
     <a href="./index.html" class="mr-2">
       <span class="font-fragment-glare font-bold text-white text-lg hover:bg-stone-200 transition-all duration-300 rounded-lg px-2 py-2">
         ← Volver al inicio
       </span>
     </a>
-  </div>
+  </header>
 
   <main class="container max-w-4xl mx-auto px-5 pt-24 md:pt-32 pb-20">
 
@@ -44,7 +64,7 @@
       <span class="inline-block px-3 py-1 mb-4 text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider bg-orange-100 rounded-full">
         Caso de estudio · Fintech
       </span>
-      <h1 class="font-fragment-glare font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-700 to-orange-400 text-3xl md:text-5xl leading-tight mb-6">
+      <h1 class="font-fragment-glare font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-700 to-orange-400 text-3xl md:text-5xl leading-tight md:leading-tight mb-6">
         Ionix Payments
       </h1>
       <p class="text-slate-600 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
@@ -58,19 +78,19 @@
     <!-- META DEL PROYECTO -->
     <section class="grid md:grid-cols-4 gap-6 mb-16 md:mb-24 border-b-2 border-slate-200 pb-8">
       <div>
-        <p class="text-xs font-fragment-glare font-semibold text-slate-400 uppercase tracking-wider mb-1">Producto</p>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Producto</p>
         <p class="text-slate-800 font-medium">Pasarela de pagos / Fintech</p>
       </div>
       <div>
-        <p class="text-xs font-fragment-glare font-semibold text-slate-400 uppercase tracking-wider mb-1">Contexto</p>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Contexto</p>
         <p class="text-slate-800 font-medium">Zeleri → Ionix Payments (Chile)</p>
       </div>
       <div>
-        <p class="text-xs font-fragment-glare font-semibold text-slate-400 uppercase tracking-wider mb-1">Rol</p>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Rol</p>
         <p class="text-slate-800 font-medium">Product Designer (diseño y rediseño de productos)</p>
       </div>
       <div>
-        <p class="text-xs font-fragment-glare font-semibold text-slate-400 uppercase tracking-wider mb-1">Timeline</p>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Timeline</p>
         <p class="text-slate-800 font-medium">2024 – 2026</p>
       </div>
     </section>
@@ -78,9 +98,10 @@
     <!-- 1. RESUMEN GENERAL -->
     <section class="mb-16 md:mb-24">
       <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">1. Resumen general</h2>
-      <div class="prose prose-slate max-w-none">
+      <div class="max-w-none">
         <p class="mb-4 leading-relaxed">Ionix Payments (antes Zeleri) es una pasarela de pagos fintech que permite a comercios procesar transacciones, gestionar pagos recurrentes y ofrecer links de pago a sus clientes. Como Product Designer a cargo del diseño y rediseño de los productos del negocio, construí todo el design system desde cero y definí los flujos de usuario para tres puntos de contacto clave: backoffice interno, backoffice del comercio y experiencia del tarjetahabiente.</p>
-        <p class="mb-4 leading-relaxed">Además del diseño de interfaces, me encargué de la definición de voz y tono, copywriting, diseño de correos transaccionales, alertas, notificaciones, branding y QA de diseño.</p>
+        <p class="mb-4 leading-relaxed">Además del diseño de interfaces, me encargué de la definición de voz y tono, copywriting, diseño de correos transaccionales, alertas, notificaciones y branding. Hice QA de diseño y también QA técnico junto al equipo: revisaba alertas, mecanismos y funcionalidades en los ambientes de prueba antes de cada release.</p>
+        <p class="mb-4 leading-relaxed">La investigación fue parte central del trabajo: entrevistas, benchmarks, análisis con Hotjar, PostHog y HubSpot, y pruebas de usabilidad. Usé IA para procesar esa información (sintetizar entrevistas, agrupar patrones y ordenar hallazgos) y llevar conclusiones concretas a las decisiones de negocio y producto.</p>
       </div>
     </section>
 
@@ -90,7 +111,7 @@
       <div class="grid md:grid-cols-2 gap-8">
         <div class="bg-slate-100 p-6 rounded-2xl border border-slate-200">
           <h3 class="font-fragment-glare font-semibold text-slate-800 text-lg mb-3">Fricción en el onboarding</h3>
-          <p class="text-slate-600 leading-relaxed">Identifiqué que el 70% de los usuarios se estancaba en el código de verificación por SMS y no completaba el registro. Propuse eliminar ese paso e implementar registro con Google y Apple. El resultado fue un +35% en conversión de registro y un +30% en finalización del onboarding.</p>
+          <p class="text-slate-600 leading-relaxed">Identifiqué que el 70% de los usuarios se estancaba en el código de verificación por SMS y no completaba el registro. Propuse eliminar ese paso e implementar registro con Google y Apple. El resultado fue un +30% en la conversión de onboarding.</p>
         </div>
         <div class="bg-slate-100 p-6 rounded-2xl border border-slate-200">
           <h3 class="font-fragment-glare font-semibold text-slate-800 text-lg mb-3">Falta de design system</h3>
@@ -105,21 +126,27 @@
       <div class="space-y-4">
         <div class="flex gap-4">
           <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
-            <i class="fa-solid fa-info"></i>
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
           </div>
           <p class="text-slate-600 leading-relaxed">Entrevistas con KAMS, Customer Success y clientes finales para entender puntos de dolor en el flujo de pago y registro.</p>
         </div>
         <div class="flex gap-4">
           <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
-            <i class="fa-solid fa-info"></i>
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
           </div>
           <p class="text-slate-600 leading-relaxed">Benchmarks de la competencia y análisis de datos con <strong>Hotjar</strong>, <strong>PostHog</strong> y Hubspot (heatmaps, screenrecordings, encuestas Likert y NPS).</p>
         </div>
         <div class="flex gap-4">
           <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
-            <i class="fa-solid fa-info"></i>
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
           </div>
           <p class="text-slate-600 leading-relaxed">Pruebas de usabilidad con <strong>Maze</strong> y <strong>Useberry</strong> para validar prototipos antes de desarrollo.</p>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <p class="text-slate-600 leading-relaxed"><strong>IA aplicada al research:</strong> usé modelos para procesar entrevistas y encuestas, agrupar patrones y contrastar los hallazgos con los datos de producto.</p>
         </div>
       </div>
       <div class="mt-8 p-6 bg-slate-50 rounded-2xl border border-slate-100">
@@ -138,7 +165,7 @@
             <p class="text-slate-600 leading-relaxed">Propuse y lideré la incorporación de registro mediante cuentas de Google y Apple (social login) para eliminar el paso del código de verificación y acelerar el onboarding.</p>
           </div>
           <div class="w-full md:w-2/3">
-            <img class="rounded-2xl shadow-md border border-slate-200" src="src/img/ionixpayments/Ipayments-1.png" alt="Pantalla de registro con Google y Apple en Ionix Payments">
+            <img class="rounded-2xl shadow-md border border-slate-200" src="src/img/ionixpayments/Ipayments-1.png" alt="Pantalla de registro con Google y Apple en Ionix Payments" width="2858" height="1620" loading="lazy" decoding="async">
           </div>
         </div>
         <div class="flex flex-col md:flex-row gap-8 items-start md:flex-row-reverse">
@@ -166,22 +193,22 @@
               <!-- Iconos -->
               <div class="flex gap-4 text-slate-600 text-sm">
                 <div class="flex items-center gap-1.5">
-                  <img src="src/img/icons/cardholder.svg" alt="Icono usuario" class="w-4 h-4 text-[#d54300]">
+                  <img src="src/img/icons/cardholder.svg" alt="Icono usuario" class="w-4 h-4 text-[#d54300]" width="32" height="32" loading="lazy" decoding="async">
                   <span>Usuario</span>
                 </div>
                 <div class="flex items-center gap-1.5">
-                  <img src="src/img/icons/check-fat.svg" alt="Icono éxito" class="w-4 h-4 text-[#004fff]">
+                  <img src="src/img/icons/check-fat.svg" alt="Icono éxito" class="w-4 h-4 text-[#004fff]" width="32" height="32" loading="lazy" decoding="async">
                   <span>Éxito</span>
                 </div>
                 <div class="flex items-center gap-1.5">
-                  <img src="src/img/icons/chart-line-up.svg" alt="Icono información" class="w-4 h-4 text-slate-600">
+                  <img src="src/img/icons/chart-line-up.svg" alt="Icono información" class="w-4 h-4 text-slate-600" width="32" height="32" loading="lazy" decoding="async">
                   <span>Información</span>
                 </div>
               </div>
               <!-- Componente tarjeta -->
               <div class="flex items-center gap-4 p-3 bg-slate-50 rounded-lg border border-slate-100">
                 <div class="w-8 h-8 rounded-full bg-[#d54300] flex items-center justify-center font-bold">
-                  <img src="src/img/icons/cardholder.svg" alt="Icono tarjeta" class="w-3 h-3" style="filter: brightness(0) invert(1);">
+                  <img src="src/img/icons/cardholder.svg" alt="Icono tarjeta" class="w-3 h-3" style="filter: brightness(0) invert(1);" width="32" height="32" loading="lazy" decoding="async">
                 </div>
                 <div class="text-sm text-white font-medium">Datos de tarjetahabiente</div>
               </div>
@@ -246,10 +273,10 @@
       <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">Pantallas adicionales</h2>
       <div class="grid md:grid-cols-2 gap-6 mt-8">
         <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
-          <img src="src/img/ionixpayments/anul.png" alt="Anulación de pago" class="w-full h-auto object-contain mx-auto p-4">
+          <img src="src/img/ionixpayments/anul.png" alt="Anulación de pago" class="w-full h-auto object-contain mx-auto p-4" width="2994" height="1648" loading="lazy" decoding="async">
         </div>
         <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
-          <img src="src/img/ionixpayments/plan.png" alt="Plan de pagos" class="w-full h-auto object-contain mx-auto p-4">
+          <img src="src/img/ionixpayments/plan.png" alt="Plan de pagos" class="w-full h-auto object-contain mx-auto p-4" width="2658" height="1640" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -260,7 +287,7 @@
       <div class="flex flex-col md:flex-row gap-8 items-start">
         <div class="w-full md:w-2/3">
           <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center">
-            <img src="src/img/ionixpayments/checkout-IP.png" alt="Checkout rediseñado de Ionix Payments" class="w-full h-auto object-contain mx-auto p-6">
+            <img src="src/img/ionixpayments/checkout-IP.png" alt="Checkout rediseñado de Ionix Payments" class="w-full h-auto object-contain mx-auto p-6" width="2886" height="1608" loading="lazy" decoding="async">
           </div>
         </div>
         <div class="w-full md:w-1/3">
@@ -272,16 +299,11 @@
     <!-- 6. RESULTADOS -->
     <section class="mb-16 md:mb-24">
       <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">6. Resultados</h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="p-8 bg-red-50 rounded-2xl border border-red-100 text-center">
-          <p class="text-xs font-fragment-glare font-semibold text-red-700 uppercase tracking-wider mb-2">Conversión registro social</p>
-          <p class="text-3xl font-fragment-glare font-extrabold text-red-800">+35%</p>
-          <p class="text-xs text-slate-500 mt-2">Registro con Google y Apple</p>
-        </div>
+      <div class="grid md:grid-cols-2 gap-6">
         <div class="p-8 bg-orange-50 rounded-2xl border border-orange-100 text-center">
-          <p class="text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider mb-2">Mejora en onboarding</p>
+          <p class="text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider mb-2">Conversión de onboarding</p>
           <p class="text-3xl font-fragment-glare font-extrabold text-orange-800">+30%</p>
-          <p class="text-xs text-slate-500 mt-2">Finalización del flujo de activación</p>
+          <p class="text-xs text-slate-500 mt-2">Registro con Google y Apple y flujos rediseñados</p>
         </div>
         <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 text-center">
           <p class="text-xs font-fragment-glare font-semibold text-slate-600 uppercase tracking-wider mb-2">Registros de plataforma</p>
@@ -297,7 +319,7 @@
         Con este rediseño, Ionix Payments cerró una etapa importante: un design system unificado, un onboarding sin fricciones y un checkout que los comercios realmente usan. El producto está en producción y sigue obteniendo excelentes resultados.
       </p>
       <a href="./index.html" class="inline-flex items-center gap-2 font-fragment-glare font-semibold text-red-700 hover:text-orange-600 transition-colors">
-        <i class="fa-solid fa-arrow-left"></i> Ver otros proyectos
+        <svg class="w-4 h-4" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg> Ver otros proyectos
       </a>
     </div>
 

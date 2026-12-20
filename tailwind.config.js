@@ -1,5 +1,5 @@
 module.exports = {
-  content: ["./**/*.{html,js}", "./node_modules/flowbite/**/*.js"],
+  content: ["./*.html", "./src/**/*.{html,js}"],
   theme: {
     extend: {
       fontFamily:{
@@ -7,8 +7,7 @@ module.exports = {
         'koulen':['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
         "fragment-glare": ["Inter", 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
         "fragment-text": ["Inter", 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-        "fragment-sans": ["Inter", 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-        "switzer": ["Switzer", 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif']
+        "fragment-sans": ["Inter", 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif']
       },
       colors: {
         negroColor: 'hsl(0, 0%, 4%)',
@@ -17,12 +16,13 @@ module.exports = {
     },
     borderWidth: {
       DEFAULT: '1px',
+      '0': '0px',
+      '2': '2px',
       '3': '3px',
+      '4': '4px',
       '5': '5px',
       '6': '6px',
+      '8': '8px',
     }
-  },
-  plugins: [
-    require('flowbite/plugin')
-  ],
+  }
 }
