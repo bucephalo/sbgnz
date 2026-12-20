@@ -96,7 +96,7 @@
     </section>
 
     <!-- 1. RESUMEN GENERAL -->
-    <section class="mb-16 md:mb-24">
+    <section id="resumen" class="mb-16 md:mb-24">
       <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">1. Resumen general</h2>
       <div class="max-w-none">
         <p class="mb-4 leading-relaxed">Telxat Radios es un sitio web corporativo dedicado a radios y soluciones de audio. El proyecto consistió en mejorar su presencia en línea a través de posicionamiento orgánico (SEO), medición de tráfico y correcciones de presentación de marca.</p>
@@ -105,7 +105,7 @@
     </section>
 
     <!-- 2. LO QUE SE LOGRÓ (FASE 1) -->
-    <section class="mb-16 md:mb-24">
+    <section id="mejoras" class="mb-16 md:mb-24">
       <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">2. Mejoras implementadas</h2>
       <div class="space-y-6">
         <div class="flex gap-4">
@@ -166,7 +166,7 @@
     </section>
 
     <!-- 3. MATERIAL ADICIONAL ENTREGADO -->
-    <section class="mb-16 md:mb-24">
+    <section id="material" class="mb-16 md:mb-24">
       <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">3. Material adicional entregado</h2>
       <div class="grid md:grid-cols-2 gap-6">
         <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
@@ -181,7 +181,7 @@
     </section>
 
     <!-- IMÁGENES -->
-    <section class="mb-16 md:mb-24">
+    <section id="capturas" class="mb-16 md:mb-24">
       <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">4. Capturas del sitio</h2>
       <div class="flex flex-col gap-6 mt-8">
         <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
@@ -203,6 +203,205 @@
     </div>
 
   </main>
+
+  <!-- Navegación flotante de secciones -->
+  <nav class="section-nav" aria-label="Secciones de la página">
+    <a href="#mejoras">Mejoras implementadas</a>
+    <a href="#material">Material adicional entregado</a>
+    <a href="#capturas">Capturas del sitio</a>
+  </nav>
+
+  <!-- Menú de secciones para pantallas angostas -->
+  <div class="section-menu">
+    <nav id="section-menu-panel" class="section-menu-panel" aria-label="Secciones de la página" hidden></nav>
+    <button type="button" class="section-menu-toggle" aria-expanded="false" aria-controls="section-menu-panel" aria-label="Abrir menú de secciones">
+      <span>Secciones</span>
+      <span class="section-menu-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </span>
+    </button>
+  </div>
+
+  <script>
+    // Navegación flotante de secciones
+    (() => {
+      const nav = document.querySelector('.section-nav');
+      const menu = document.querySelector('.section-menu');
+      const toggle = document.querySelector('.section-menu-toggle');
+      const menuPanel = document.getElementById('section-menu-panel');
+
+      if (!nav) return;
+
+      const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
+
+      // Genera la lista del menú móvil a partir de la navegación de escritorio
+      if (menuPanel && navLinks.length) {
+        menuPanel.replaceChildren();
+        navLinks.forEach((link) => {
+          const item = document.createElement('a');
+          item.href = link.getAttribute('href');
+          item.textContent = link.textContent;
+          menuPanel.appendChild(item);
+        });
+      }
+
+      const items = navLinks
+        .map((link) => ({
+          href: link.getAttribute('href'),
+          section: document.querySelector(link.getAttribute('href')),
+        }))
+        .filter((item) => item.section);
+
+      const triggerSelector = nav.dataset.navTrigger;
+      const trigger = triggerSelector ? document.querySelector(triggerSelector) : (items[0] ? items[0].section : null);
+
+      let pinnedHref = null;
+      let autoScrollTarget = null;
+      let autoScrollTimer = null;
+      let isAutoScrolling = false;
+
+      const closeMenu = () => {
+        if (!menuPanel || !toggle) return;
+        menuPanel.hidden = true;
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Abrir menú de secciones');
+      };
+
+      const setActive = (href) => {
+        document.querySelectorAll('.section-nav a, .section-menu-panel a').forEach((link) => {
+          if (link.getAttribute('href') === href) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      const updateActive = () => {
+        if (!items.length) return;
+        const showLine = window.innerHeight * 0.35;
+        const switchLine = window.innerHeight * 0.8;
+        const isVisible = trigger ? trigger.getBoundingClientRect().top <= showLine : false;
+
+        nav.classList.toggle('is-visible', isVisible);
+        if (menu) menu.classList.toggle('is-visible', isVisible);
+        if (!isVisible) closeMenu();
+
+        // Mantiene marcado el enlace elegido mientras dura el desplazamiento automático
+        if (pinnedHref) {
+          setActive(pinnedHref);
+          return;
+        }
+
+        let current = items[0];
+        for (const item of items) {
+          if (item.section.getBoundingClientRect().top <= switchLine) {
+            current = item;
+          }
+        }
+
+        const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        if (atBottom) current = items[items.length - 1];
+
+        setActive(current.href);
+      };
+
+      // Lleva la sección elegida a la zona media de la pantalla y la deja marcada
+      const goToSection = (event) => {
+        const link = event.target.closest('a[href^="#"]');
+        if (!link) return;
+
+        const href = link.getAttribute('href');
+        const target = document.querySelector(href);
+        if (!target) return;
+
+        event.preventDefault();
+        closeMenu();
+        pinnedHref = href;
+        setActive(href);
+
+        if (history.pushState) history.pushState(null, '', href);
+
+        const top = window.scrollY + target.getBoundingClientRect().top - window.innerHeight * 0.4;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        autoScrollTarget = Math.max(0, Math.min(top, maxScroll));
+        isAutoScrolling = true;
+        clearTimeout(autoScrollTimer);
+        autoScrollTimer = setTimeout(() => {
+          isAutoScrolling = false;
+        }, 2500);
+
+        window.scrollTo({
+          top: autoScrollTarget,
+          behavior: 'smooth',
+        });
+
+        updateActive();
+      };
+
+      nav.addEventListener('click', goToSection);
+      if (menuPanel) menuPanel.addEventListener('click', goToSection);
+
+      const clearPin = () => {
+        pinnedHref = null;
+      };
+
+      window.addEventListener('wheel', clearPin, { passive: true });
+      window.addEventListener('touchstart', clearPin, { passive: true });
+      window.addEventListener('pointerdown', clearPin);
+      window.addEventListener('keydown', clearPin);
+
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        // Un scroll manual posterior retoma el scroll-spy normal
+        if (!isAutoScrolling && pinnedHref && (autoScrollTarget === null || Math.abs(window.scrollY - autoScrollTarget) > 2)) {
+          pinnedHref = null;
+        }
+        if (isAutoScrolling && autoScrollTarget !== null && Math.abs(window.scrollY - autoScrollTarget) <= 2) {
+          isAutoScrolling = false;
+        }
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          updateActive();
+          ticking = false;
+        });
+      }, { passive: true });
+
+      window.addEventListener('resize', updateActive);
+      window.addEventListener('hashchange', updateActive);
+      updateActive();
+
+      // Menú desplegable de secciones en pantallas angostas
+      if (menu && toggle && menuPanel) {
+        toggle.addEventListener('click', () => {
+          if (!menuPanel.hidden) {
+            closeMenu();
+          } else {
+            menuPanel.hidden = false;
+            toggle.setAttribute('aria-expanded', 'true');
+            toggle.setAttribute('aria-label', 'Cerrar menú de secciones');
+          }
+        });
+
+        document.addEventListener('click', (event) => {
+          if (!menuPanel.hidden && !menu.contains(event.target)) closeMenu();
+        });
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && !menuPanel.hidden) {
+            closeMenu();
+            toggle.focus();
+          }
+        });
+
+        const desktop = window.matchMedia('(min-width: 1280px)');
+        desktop.addEventListener('change', (event) => {
+          if (event.matches) closeMenu();
+        });
+      }
+    })();
+  </script>
 
 </body>
 </html>
