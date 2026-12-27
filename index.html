@@ -28,70 +28,19 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="preload" href="src/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="dist/output.css">
-
-  <!-- <script src="./main.js"></script> -->
-  <!-- <link rel="shortcut icon" href="myIcon.ico?v=2" type="image/x-icon"> -->
-  <!-- <link rel="icon" href="myIcon.ico?v=2" type="image/x-icon"> -->
-
-  <link rel="shortcut icon" sizes="57x57" href="apple-icon-57x57.png?v=2">
-  <link rel="shortcut icon" sizes="60x60" href="apple-icon-60x60.png?v=2">
-  <link rel="shortcut icon" sizes="72x72" href="apple-icon-72x72.png?v=2">
-  <link rel="shortcut icon" sizes="76x76" href="apple-icon-76x76.png?v=2">
-  <link rel="shortcut icon" sizes="114x114" href="apple-icon-114x114.png?v=2">
-  <link rel="shortcut icon" sizes="120x120" href="apple-icon-120x120.png?v=2">
-  <link rel="shortcut icon" sizes="144x144" href="apple-icon-144x144.png?v=2">
-  <link rel="shortcut icon" sizes="152x152" href="apple-icon-152x152.png?v=2">
-  <link rel="shortcut icon" sizes="180x180" href="apple-icon-180x180.png?v=2">
-  <link rel="shortcut icon" type="image/png" sizes="192x192" href="android-icon-192x192.png?v=2">
-  <link rel="shortcut icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
-  <link rel="shortcut icon" type="image/png" sizes="96x96" href="favicon-96x96.png?v=2">
-  <link rel="shortcut icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
-  <link rel="manifest" href="manifest.json">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
-  <meta name="theme-color" content="#ffffff">
 </head>
 
 <body class="antialiased background-index">
   
   <!-- !Header -->
   <header class="absolute right-5 top-5 pl-5">
-    <!-- Botón Index -->
-    <a class="mr-2" href="./index.html">
-        <span class="
-        font-fragment-glare
-        font-bold
-        text-white
-        text-lg
-        hover:bg-stone-200
-        transition-all 
-        duration-300
-        rounded-lg
-        px-2
-        py-2
-        ">
-        Inicio
-        </span>
-    </a>
-    <!-- Botón Portafolio -->
-    
-    <!-- Botón Contacto -->
-    <a class="mr-2" href="./contacto.html">
-        <span class="
-        font-fragment-glare
-        font-bold
-        text-white
-        text-lg
-        hover:bg-stone-200
-        transition-all 
-        duration-300
-        rounded-lg
-        px-2
-        py-2
-        ">
-        Contacto
-        </span>
-    </a>
+    <nav class="flex items-center gap-1" aria-label="Principal">
+      <a class="rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-white transition-all duration-300 hover:bg-stone-200" href="./index.html" aria-current="page">Inicio</a>
+      <a class="rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-white transition-all duration-300 hover:bg-stone-200" href="./contacto.html">Contacto</a>
+      <a class="inline-flex h-9 w-9 items-center justify-center rounded-lg transition-all duration-300 hover:bg-stone-200" href="https://www.linkedin.com/in/sbgnz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Sebastián González (se abre en una pestaña nueva)">
+        <img src="src/img/icons/linkedin-logo.svg" alt="" width="32" height="32" class="h-5 w-5" decoding="async">
+      </a>
+    </nav>
   </header>
 
   <main>
@@ -117,33 +66,41 @@
                 <span class="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 leading-none">Product Designer</span>
                 <span class="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 leading-none">AI Builder</span>
                 <span class="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 leading-none">UX Research</span>
-                <span class="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 leading-none">Content Design</span>
                 <span class="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 leading-none">UX Writing</span>
               </p>
-              <p class="mt-3 flex items-center gap-2 text-sm font-medium text-slate-500">
-                <svg class="h-auto w-4 rounded-[2px] ring-1 ring-slate-900/15" viewBox="0 0 30 20" aria-hidden="true" focusable="false">
-                  <rect width="30" height="20" fill="#ffffff"/>
-                  <rect y="10" width="30" height="10" fill="#d52b1e"/>
-                  <rect width="10" height="10" fill="#0039a6"/>
-                  <polygon points="5,1.8 5.76,3.95 8.04,4.01 6.24,5.4 6.88,7.59 5,6.3 3.12,7.59 3.76,5.4 1.96,4.01 4.24,3.95" fill="#ffffff"/>
-                </svg>
-                <span>Santiago, Chile.</span>
+              <p class="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-sm font-medium text-slate-500">
+                <span class="flex items-center gap-2">
+                  <svg class="h-auto w-4 rounded-[2px] ring-1 ring-slate-900/15" viewBox="0 0 30 20" aria-hidden="true" focusable="false">
+                    <rect width="30" height="20" fill="#ffffff"/>
+                    <rect y="10" width="30" height="10" fill="#d52b1e"/>
+                    <rect width="10" height="10" fill="#0039a6"/>
+                    <polygon points="5,1.8 5.76,3.95 8.04,4.01 6.24,5.4 6.88,7.59 5,6.3 3.12,7.59 3.76,5.4 1.96,4.01 4.24,3.95" fill="#ffffff"/>
+                  </svg>
+                  <span>Santiago, Chile.</span>
+                </span>
+                <span class="text-slate-300" aria-hidden="true">·</span>
+                <a class="inline-flex items-center gap-1 font-medium text-slate-800 underline decoration-slate-300 underline-offset-4 transition-colors hover:text-slate-600" href="./CV-Sebastian-Gonzalez-Jorquera.pdf" target="_blank" rel="noopener">
+                  Descargar CV
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
+                </a>
               </p>
             </div>
           </div>
 
           <p class="mt-6 text-base leading-relaxed text-slate-600">
-            Product Designer con más de 7 años diseñando productos digitales complejos en fintech y salud. Trabajo con enfoque AI First: aplico inteligencia artificial en research, análisis de mercado, diseño de contenido, voz y tono y UX writing, y orquesto agentes para llevar una especificación hasta código. Lideré productos de punta a punta, decidiendo qué construir y cómo priorizarlo junto al negocio, y validando con investigación, pruebas de usabilidad y datos de comportamiento. Especialista en Design Systems y prototipado en código. Titulado como Ingeniero en Administración (Duoc UC), con foco en métricas y decisiones de negocio.
+            Product Designer con más de 7 años diseñando productos digitales complejos en fintech y salud. Trabajo con enfoque AI First: aplico inteligencia artificial en research, análisis de mercado, contenido, voz y tono, y UX writing, además de usarla para sintetizar entrevistas y contrastar hallazgos con datos. Lideré productos de punta a punta, decidiendo qué construir y cómo priorizarlo junto al negocio, validando con investigación, pruebas de usabilidad y datos de comportamiento. En cada sprint hacía QA de diseño y funcional, revisando flujos, alertas y funcionalidades en los ambientes de prueba. Especialista en Design Systems y prototipado en código. Titulado como Ingeniero en Administración (Duoc UC), con foco en métricas y decisiones de negocio.
           </p>
         </div>
 
         <div class="w-full md:w-2/5 flex justify-center md:justify-end">
           <img
-            src="src/img/lluvia-cubos.gif"
+            id="hero-anim"
+            src="src/img/lluvia-cubos-poster.png"
+            data-src="src/img/lluvia-cubos.gif"
             width="420"
             height="300"
             class="w-full max-w-[420px] h-auto"
-            alt="Animación de cubos que caen sobre una base y se disuelven" decoding="async" fetchpriority="high" />
+            alt="" aria-hidden="true" decoding="async" />
         </div>
 
       </div>
@@ -167,13 +124,19 @@
           <div class="grid grid-cols-1 gap-1 py-5 md:grid-cols-[210px_1fr] md:gap-10">
             <dt class="text-sm font-semibold text-slate-800">Contenido</dt>
             <dd class="text-sm leading-relaxed text-slate-600">
-              Diseño de contenido, voz y tono, microcopy, mensajes de error y UX writing para productos, correos y notificaciones.
+              Contenido, voz y tono, microcopy, mensajes de error y UX writing para productos, correos y notificaciones.
             </dd>
           </div>
           <div class="grid grid-cols-1 gap-1 py-5 md:grid-cols-[210px_1fr] md:gap-10">
             <dt class="text-sm font-semibold text-slate-800">Diseño y ejecución</dt>
             <dd class="text-sm leading-relaxed text-slate-600">
-              Design Systems, prototipos en Figma y en código (HTML/CSS, Angular, Vue, Ionic), y QA de diseño junto a desarrollo antes de cada entrega.
+              Design Systems, prototipos en Figma y en código (HTML/CSS, Angular, Vue, Ionic), y QA de diseño y funcional en cada sprint junto a desarrollo.
+            </dd>
+          </div>
+          <div class="grid grid-cols-1 gap-1 py-5 md:grid-cols-[210px_1fr] md:gap-10">
+            <dt class="text-sm font-semibold text-slate-800">IA aplicada</dt>
+            <dd class="text-sm leading-relaxed text-slate-600">
+              Uso IA para sintetizar entrevistas, agrupar hallazgos y acelerar contenido y UX writing. En isiapps trabajo con un flujo de desarrollo asistido por IA: un orquestador coordina agentes que exploran, especifican, implementan y verifican.
             </dd>
           </div>
         </dl>
@@ -192,160 +155,150 @@
 
   <div id="casos-de-estudio" class="mt-24 flex justify-center px-5">
     <div class="container max-w-4xl">
-                <!-- PROYECTOS: TARJETAS -->
-        <div class="max-w-3xl">
-            <h2 class="
-                text-slate-800
-                font-semibold
-                text-2xl 
-                md:text-4xl
-                block w-full mb-2
-            ">Proyectos relevantes</h2>
-            <p class="text-slate-600 mt-3 leading-relaxed">
-              Selección de casos de estudio en fintech, salud, educación y agendamiento. Haz clic en cualquier proyecto para ver el proceso completo, la investigación y los resultados.
-            </p>
-        </div>
 
-        <div class="mt-12 md:mt-16 space-y-10">
-            <div class="flex flex-col gap-6 border-y border-slate-200 py-6">
-
-                <!-- Proyecto Ionix -->
-                <a id="caso-ionix" href="./ionix-payments.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
-                    <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl">
-                        <img src="src/img/ionixpayments/Ipayments-1.png" alt="Ionix Payments - Pantalla de registro" class="w-full h-full object-cover" width="2858" height="1620" loading="lazy" decoding="async">
-                    </div>
-                    <div class="flex-1 min-w-0">
-                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Fintech · 2024-2026</span>
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Product Designer</span>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">Ionix Payments — Pasarela de pagos</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">Rediseño de punta a punta: implementé registro con Google y Apple, mejorando la conversión del onboarding en +30%.</p>
-                        <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
-                            <span>Ver caso de estudio</span>
-                            <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Proyecto Agéndika -->
-                <a id="caso-agendika" href="./agendika.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
-                    <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl">
-                        <img src="src/img/agendika/ag-1.png" alt="Agéndika - Pantalla principal" class="w-full h-full object-cover" width="2778" height="1580" loading="lazy" decoding="async">
-                    </div>
-                    <div class="flex-1 min-w-0">
-                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Profesionales · 2025</span>
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Product Designer</span>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">Agéndika — Sistema de agendamiento</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">Sistema de agendamiento para profesionales de todo tipo con IA aplicada. En producción en agendika.cl, listo para que profesionales de cualquier rubro agenden citas.</p>
-                        <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
-                            <span>Ver caso de estudio</span>
-                            <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Proyecto Profesores y Apoderados -->
-                <a id="caso-profesores" href="./profesores-apoderados.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
-                    <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl">
-                        <img src="src/img/portafolio-1/portafolio-img_1.png" alt="App apoderados y sistema web profesores" class="w-full h-full object-cover" width="712" height="1268" loading="lazy" decoding="async">
-                    </div>
-                    <div class="flex-1 min-w-0">
-                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Educación · 2021-2022</span>
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Product Designer</span>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">Profesores y Apoderados</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">Sistema web para profesores y app móvil para apoderados. Proyecto educativo que quedó en desarrollo, sentando las bases para una comunicación más fluida entre colegios, profesores y apoderados.</p>
-                        <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
-                            <span>Ver caso de estudio</span>
-                            <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Proyecto Interclínicas -->
-                <a id="caso-masterkey" href="./interclinicas.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
-                    <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl">
-                        <img src="src/img/interclinicas web/agenda-1.png" alt="ReservaMédica - Agendamiento Interclínicas" class="w-full h-full object-cover" width="3700" height="1822" loading="lazy" decoding="async">
-                    </div>
-                    <div class="flex-1 min-w-0">
-                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Salud · 2019-2022</span>
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Diseñador UX/UI</span>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">Masterkey — ReservaMédica y Ficha médica</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">Sistema web de agendamiento (ReservaMédica) y ficha médica para clínicas. Me reuní con directores de clínicas y médicos para mejorar el sistema. Ambos sistemas aún en producción.</p>
-                        <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
-                            <span>Ver caso de estudio</span>
-                            <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Proyecto Micopiloto -->
-                <a id="caso-micopiloto" href="./micopiloto.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
-                    <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl">
-                        <img src="src/img/mic/app_devices-472107255.png" alt="Micopiloto APP" class="w-full h-full object-cover" width="950" height="1314" loading="lazy" decoding="async">
-                    </div>
-                    <div class="flex-1 min-w-0">
-                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Automotriz · 2023</span>
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Product Designer</span>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">Micopiloto APP</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">Construida desde cero dentro de la célula de Micopiloto en IONIX. App móvil nativa (iOS y Android) para conductores: carga de combustible, descuentos en estanque y gestión de beneficios Enex. Lideré el diseño y la coordinación con desarrolladores.</p>
-                        <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
-                            <span>Ver caso de estudio</span>
-                            <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Proyecto Telxat Radios -->
-                <a id="caso-telxat" href="./telxatradios.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
-                    <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl">
-                        <img src="src/img/telxatradios/og-image-telxat.png" alt="Telxat Radios" class="w-full h-full object-cover" width="1200" height="630" loading="lazy" decoding="async">
-                    </div>
-                    <div class="flex-1 min-w-0">
-                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Marketing web · 2026</span>
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Product Designer</span>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">Telxat Radios — SEO y mejoras web</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">Mejoras de posicionamiento web, SEO y medición de tráfico para Telxat Radios. Implementé GA4, Search Console, políticas de privacidad y cookies, y medición de clics en «Cotizar».</p>
-                        <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
-                            <span>Ver caso de estudio</span>
-                            <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Proyecto isiapps -->
-                <a id="caso-isiapps" href="./isiapps.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
-                    <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl flex items-center justify-center">
-                        <img src="src/img/isiapps/isiapps-logo.svg" alt="isiapps - Startup propia" class="w-36 h-auto mx-auto" width="48" height="48" loading="lazy" decoding="async">
-                    </div>
-                    <div class="flex-1 min-w-0">
-                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Startup propia · 2021-presente</span>
-                            <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Founder / Product Designer</span>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">isiapps — Startup propia</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">isiapps es mi startup de productos digitales, fundada junto a un par de amigos. Lidero la investigación, el diseño de flujos de usuario y el prototipado en Figma y código.</p>
-                        <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
-                            <span>Ver caso de estudio</span>
-                            <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
-                        </div>
-                    </div>
-                </a>
-
-            </div>
-        </div>
+      <div class="max-w-3xl">
+        <h2 class="text-slate-800 font-semibold text-2xl md:text-4xl block w-full mb-2">Proyectos relevantes</h2>
+        <p class="text-slate-600 mt-3 leading-relaxed">
+          Selección de casos de estudio en fintech, salud, educación y agendamiento. Cada caso resume el contexto, el rol y el estado actual del proyecto.
+        </p>
       </div>
+
+      <div class="mt-12 md:mt-16 space-y-10">
+            <a id="caso-ionix" href="./ionix-payments.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border border-slate-200 rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
+              <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl bg-slate-50 ring-1 ring-inset ring-slate-200/70">
+                <img src="src/img/ionixpayments/Ipayments-1.png" alt="Ionix Payments - Pantalla de registro" class="w-full h-full object-contain p-2" width="2858" height="1620" loading="lazy" decoding="async">
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Fintech · 2024-2026</span>
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider leading-none text-slate-600"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>En producción</span>
+                  </div>
+                  <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Product Designer</span>
+                </div>
+                <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">Ionix Payments — Pasarela de pagos</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">Rediseño de punta a punta: implementé registro con Google y Apple, mejorando la conversión del onboarding en +30%.</p>
+                <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
+                  <span>Ver caso de estudio</span>
+                  <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                </div>
+              </div>
+            </a>
+
+            <a id="caso-masterkey" href="./interclinicas.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border border-slate-200 rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
+              <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl bg-slate-50 ring-1 ring-inset ring-slate-200/70">
+                <img src="src/img/interclinicas web/ficha-1.png" alt="Agenda de citas en ReservaMédica — Masterkey" class="w-full h-full object-contain p-2" width="1336" height="693" loading="lazy" decoding="async">
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Salud · 2019-2022</span>
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider leading-none text-slate-600"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>En producción</span>
+                  </div>
+                  <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Diseñador UX/UI</span>
+                </div>
+                <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">Masterkey — ReservaMédica y Ficha médica</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">Sistema web de agendamiento (ReservaMédica) y ficha médica para clínicas. Me reuní con directores de clínicas y médicos para mejorar el sistema. Ambos sistemas aún en producción.</p>
+                <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
+                  <span>Ver caso de estudio</span>
+                  <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                </div>
+              </div>
+            </a>
+
+            <a id="caso-micopiloto" href="./micopiloto.html" class="flex flex-col md:flex-row gap-6 items-start bg-white border border-slate-200 rounded-2xl p-6 md:p-8 hover:border-slate-300 transition-colors duration-200 group">
+              <div class="w-full md:w-80 h-48 md:h-64 overflow-hidden flex-shrink-0 rounded-xl bg-slate-50 ring-1 ring-inset ring-slate-200/70">
+                <img src="src/img/mic/app_devices-472107255.png" alt="Micopiloto APP en dispositivos móviles" class="w-full h-full object-contain p-2" width="950" height="1314" loading="lazy" decoding="async">
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 mb-2">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Automotriz · 2023</span>
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider leading-none text-slate-600"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>En producción</span>
+                  </div>
+                  <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Product Designer</span>
+                </div>
+                <h3 class="font-bold text-slate-900 text-lg md:text-xl mb-2 leading-tight group-hover:text-slate-600 transition-colors">Micopiloto APP</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">Construida desde cero dentro de la célula de Micopiloto en IONIX. App móvil nativa (iOS y Android) para conductores: carga de combustible, descuentos en estanque y gestión de beneficios Enex. Lideré el diseño y la coordinación con desarrolladores.</p>
+                <div class="flex items-center gap-1.5 text-xs font-medium text-slate-700">
+                  <span>Ver caso de estudio</span>
+                  <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                </div>
+              </div>
+            </a>
+      </div>
+
+      <section class="mt-16 md:mt-20" aria-labelledby="otros-proyectos">
+        <h3 id="otros-proyectos" class="text-[11px] uppercase tracking-[0.14em] text-slate-500">Otros proyectos</h3>
+        <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+            <a id="caso-isiapps" href="./isiapps.html" class="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 hover:border-slate-300 transition-colors duration-200">
+              <div class="mb-5 flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-xl bg-slate-50 p-3 ring-1 ring-inset ring-slate-200/70">
+                <img src="src/img/isiapps/isiapps-logo.svg" alt="isiapps - Startup propia" class="h-full w-full object-contain" width="48" height="48" loading="lazy" decoding="async">
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Startup propia · 2021-presente</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider leading-none text-slate-600"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>Activa</span>
+              </div>
+              <h4 class="mt-2 font-bold text-slate-900 text-base md:text-lg leading-tight group-hover:text-slate-600 transition-colors">isiapps — Startup propia</h4>
+              <p class="mt-2 text-slate-600 text-sm leading-relaxed line-clamp-3">isiapps es mi startup de productos digitales, fundada junto a un par de amigos. Lidero la investigación, el diseño de flujos de usuario y el prototipado en Figma y código.</p>
+              <span class="mt-auto pt-4 inline-flex items-center gap-1.5 text-xs font-medium text-slate-700">
+                <span>Ver caso de estudio</span>
+                <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+              </span>
+            </a>
+
+            <a id="caso-telxat" href="./telxatradios.html" class="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 hover:border-slate-300 transition-colors duration-200">
+              <div class="mb-5 flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-xl bg-slate-50 p-3 ring-1 ring-inset ring-slate-200/70">
+                <img src="src/img/telxatradios/og-image-telxat.png" alt="Telxat Radios" class="h-full w-full object-contain" width="1200" height="630" loading="lazy" decoding="async">
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Marketing web · 2026</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider leading-none text-slate-600"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>Completada</span>
+              </div>
+              <h4 class="mt-2 font-bold text-slate-900 text-base md:text-lg leading-tight group-hover:text-slate-600 transition-colors">Telxat Radios — SEO y mejoras web</h4>
+              <p class="mt-2 text-slate-600 text-sm leading-relaxed line-clamp-3">Mejoras de posicionamiento web, SEO y medición de tráfico para Telxat Radios. Implementé GA4, Search Console, políticas de privacidad y cookies, y medición de clics en «Cotizar».</p>
+              <span class="mt-auto pt-4 inline-flex items-center gap-1.5 text-xs font-medium text-slate-700">
+                <span>Ver caso de estudio</span>
+                <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+              </span>
+            </a>
+
+            <a id="caso-agendika" href="./agendika.html" class="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 hover:border-slate-300 transition-colors duration-200">
+              <div class="mb-5 flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-xl bg-slate-50 p-3 ring-1 ring-inset ring-slate-200/70">
+                <img src="src/img/agendika/ag-1.png" alt="Agéndika - Pantalla principal" class="h-full w-full object-contain" width="2778" height="1580" loading="lazy" decoding="async">
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Profesionales · 2025</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider leading-none text-amber-800"><span class="h-1.5 w-1.5 rounded-full bg-amber-500"></span>En producción · Standby</span>
+              </div>
+              <h4 class="mt-2 font-bold text-slate-900 text-base md:text-lg leading-tight group-hover:text-slate-600 transition-colors">Agéndika — Sistema de agendamiento</h4>
+              <p class="mt-2 text-slate-600 text-sm leading-relaxed line-clamp-3">Sistema de agendamiento con IA aplicada, en producción en agendika.cl. En pausa y sin usuarios activos por ahora.</p>
+              <span class="mt-auto pt-4 inline-flex items-center gap-1.5 text-xs font-medium text-slate-700">
+                <span>Ver caso de estudio</span>
+                <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+              </span>
+            </a>
+
+            <a id="caso-profesores" href="./profesores-apoderados.html" class="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 hover:border-slate-300 transition-colors duration-200">
+              <div class="mb-5 flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-xl bg-slate-50 p-3 ring-1 ring-inset ring-slate-200/70">
+                <img src="src/img/portafolio-1/portafolio-img_1.png" alt="App apoderados y sistema web profesores" class="h-full w-full object-contain" width="712" height="1268" loading="lazy" decoding="async">
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Educación · 2021-2022</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider leading-none text-amber-800"><span class="h-1.5 w-1.5 rounded-full bg-amber-500"></span>Estancado</span>
+              </div>
+              <h4 class="mt-2 font-bold text-slate-900 text-base md:text-lg leading-tight group-hover:text-slate-600 transition-colors">Profesores y Apoderados</h4>
+              <p class="mt-2 text-slate-600 text-sm leading-relaxed line-clamp-3">Sistema web para profesores y app móvil para apoderados. Proyecto educativo que quedó en desarrollo, sentando las bases para una comunicación más fluida entre colegios, profesores y apoderados.</p>
+              <span class="mt-auto pt-4 inline-flex items-center gap-1.5 text-xs font-medium text-slate-700">
+                <span>Ver caso de estudio</span>
+                <svg class="w-3 h-3" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+              </span>
+            </a>
+        </div>
+      </section>
+
     </div>
+  </div>
 
   </main>
 
@@ -369,6 +322,21 @@
   </button>
 
 
+
+  <script>
+    // Animacion del hero: se carga solo si el sistema no pide reducir movimiento.
+    (() => {
+      const anim = document.getElementById('hero-anim');
+      if (!anim || !anim.dataset.src) return;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const play = () => { anim.src = anim.dataset.src; };
+      if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(play, { timeout: 2000 });
+      } else {
+        window.addEventListener('load', play);
+      }
+    })();
+  </script>
 
   <script>
     // Mostrar/ocultar botón "Volver arriba" según el scroll
@@ -396,12 +364,12 @@
   <!-- Navegación flotante de casos de estudio -->
   <nav class="section-nav" aria-label="Casos de estudio" data-nav-trigger="#casos-de-estudio">
     <a href="#caso-ionix">Ionix Payments</a>
-    <a href="#caso-agendika">Agéndika</a>
-    <a href="#caso-profesores">Profesores y Apoderados</a>
     <a href="#caso-masterkey">Masterkey</a>
     <a href="#caso-micopiloto">Micopiloto APP</a>
-    <a href="#caso-telxat">Telxat Radios</a>
     <a href="#caso-isiapps">isiapps</a>
+    <a href="#caso-telxat">Telxat Radios</a>
+    <a href="#caso-agendika">Agéndika</a>
+    <a href="#caso-profesores">Profesores y Apoderados</a>
   </nav>
 
   <!-- Menú de secciones para pantallas angostas -->
