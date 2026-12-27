@@ -1,19 +1,17 @@
 // Tema claro / oscuro.
 // Se carga en el <head> (sin defer) para aplicar el tema antes del primer
-// pintado. El botón [data-theme-toggle] alterna entre claro y oscuro.
+// pintado. El tema por defecto es el claro; el boton [data-theme-toggle]
+// alterna entre claro y oscuro y recuerda la eleccion.
 (function () {
   var KEY = 'theme';
   var root = document.documentElement;
-  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
   var isEnglish = (root.getAttribute('lang') || '').toLowerCase().indexOf('en') === 0;
 
   function current() {
     try {
-      var value = localStorage.getItem(KEY);
-      if (value === 'light' || value === 'dark') return value;
+      if (localStorage.getItem(KEY) === 'dark') return 'dark';
     } catch (error) {}
-    // Sin preferencia guardada, arranca con el ajuste del sistema.
-    return mq && mq.matches ? 'dark' : 'light';
+    return 'light';
   }
 
   function apply() {

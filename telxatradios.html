@@ -241,9 +241,6 @@
         }))
         .filter((item) => item.section);
 
-      const triggerSelector = nav.dataset.navTrigger;
-      const trigger = triggerSelector ? document.querySelector(triggerSelector) : (items[0] ? items[0].section : null);
-
       let pinnedHref = null;
       let autoScrollTarget = null;
       let autoScrollTimer = null;
@@ -268,9 +265,14 @@
 
       const updateActive = () => {
         if (!items.length) return;
-        const showLine = window.innerHeight * 0.45;
-        const switchLine = window.innerHeight * 0.4;
-        const isVisible = trigger ? trigger.getBoundingClientRect().top <= showLine : false;
+        const switchLine = window.innerHeight * 0.6;
+
+        // La lista aparece cuando el titulo de la primera seccion entra en el
+        // 20% inferior de la pantalla, con un minimo de scroll para que no
+        // aparezca en el primer instante.
+        const showLine = window.innerHeight * 0.8;
+        const firstTitle = items[0].section.querySelector('h2') || items[0].section;
+        const isVisible = window.scrollY > 48 && firstTitle.getBoundingClientRect().top <= showLine;
 
         nav.classList.toggle('is-visible', isVisible);
         if (menu) menu.classList.toggle('is-visible', isVisible);
