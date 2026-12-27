@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case study: Ionix Payments | Sebastián González</title>
+  <meta name="description" content="Ionix Payments case study: payment gateway redesign, onboarding and checkout, with +30% onboarding conversion.">
+  <link rel="canonical" href="https://www.sbgnz.cl/en/ionix-payments.html">
+  <link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/ionix-payments.html">
+  <link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/ionix-payments.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Sebastián González">
+  <meta property="og:title" content="Case study: Ionix Payments | Sebastián González">
+  <meta property="og:description" content="Ionix Payments case study: payment gateway redesign, onboarding and checkout, with +30% onboarding conversion.">
+  <meta property="og:url" content="https://www.sbgnz.cl/en/ionix-payments.html">
+  <meta property="og:image" content="https://www.sbgnz.cl/src/img/ionixpayments/Ipayments-1.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Case study: Ionix Payments | Sebastián González">
+  <meta name="twitter:description" content="Ionix Payments case study: payment gateway redesign, onboarding and checkout, with +30% onboarding conversion.">
+  <meta name="twitter:image" content="https://www.sbgnz.cl/src/img/ionixpayments/Ipayments-1.png">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-icon-180x180.png">
+  <link rel="manifest" href="../manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="../ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="../src/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../src/theme.js"></script>
+  <link rel="stylesheet" href="../dist/output.css">
+</head>
+<body class="antialiased background-index">
+
+  <!-- Header simple -->
+  <header class="absolute right-5 top-5 pl-5">
+    <nav class="flex items-center gap-0.5 sm:gap-1" aria-label="Main">
+      <a class="rounded-lg px-2 py-2 font-fragment-glare text-[15px] font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200 sm:text-lg" href="index.html"><span class="sm:hidden">← Home</span><span class="hidden sm:inline">← Back to home</span></a>
+      <a class="hidden rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200 sm:inline" href="contact.html">Contact</a>
+      <a class="inline-flex h-9 w-9 items-center justify-center rounded-lg transition-all duration-300 hover:bg-stone-200" href="https://www.linkedin.com/in/sbgnz/" target="_blank" rel="noopener noreferrer" aria-label="Sebastián González on LinkedIn (opens in a new tab)"><img src="../src/img/icons/linkedin-brand.svg" alt="" width="32" height="32" class="h-5 w-5" decoding="async"></a>
+      <button type="button" data-theme-toggle class="inline-flex h-9 w-9 items-center justify-center rounded-lg text-slate-900 transition-all duration-300 hover:bg-stone-200" aria-label="Change theme"><svg class="theme-icon theme-icon-sun h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-icon theme-icon-moon h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+    </nav>
+  </header>
+
+  <main class="container max-w-4xl mx-auto px-5 pt-24 md:pt-32 pb-20">
+
+    <!-- HERO DEL CASO -->
+    <div class="text-center mb-16 md:mb-24">
+      <span class="inline-block px-3 py-1 mb-4 text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider bg-orange-100 rounded-full">
+        Case study · Fintech
+      </span>
+      <h1 class="font-fragment-glare font-extrabold text-slate-800 text-3xl md:text-5xl leading-tight md:leading-tight mb-6">
+        Ionix Payments
+      </h1>
+      <p class="text-slate-600 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+        End-to-end redesign of a payment gateway: design system from scratch, onboarding flows, checkouts and backoffice for fintech.
+      </p>
+      <p class="text-slate-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed mt-4">
+        I redesigned the entire system, applying the Design System to every screen, with a new typeface and new colors that unified the experience. I also built code prototypes (HTML/CSS, Angular, Vue and Ionic) and took part in implementing apps and websites, coordinating with the development team to validate technical feasibility. I applied UX fundamentals such as human behavior, Nielsen's heuristics and UX laws, and designed NPS and Likert surveys with Hotjar to measure customer satisfaction.
+      </p>
+    </div>
+
+    <!-- META DEL PROYECTO -->
+    <section class="grid md:grid-cols-4 gap-6 mb-16 md:mb-24 border-b-2 border-slate-200 pb-8">
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Product</p>
+        <p class="text-slate-800 font-medium">Payment gateway / Fintech</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Context</p>
+        <p class="text-slate-800 font-medium">Zeleri → Ionix Payments (Chile)</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Role</p>
+        <p class="text-slate-800 font-medium">Product Designer (product design and redesign)</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Timeline</p>
+        <p class="text-slate-800 font-medium">2024 – 2026</p>
+      </div>
+    </section>
+
+    <!-- 1. RESUMEN GENERAL -->
+    <section id="resumen" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">1. Overview</h2>
+      <div class="max-w-none">
+        <p class="mb-4 leading-relaxed">Ionix Payments (formerly Zeleri) is a fintech payment gateway that lets merchants process transactions, manage recurring payments and offer payment links to their customers. As the Product Designer in charge of designing and redesigning the company's products, I built the entire design system from scratch and defined the user flows for three key touchpoints: internal backoffice, merchant backoffice and the cardholder experience.</p>
+        <p class="mb-4 leading-relaxed">Beyond interface design, I was responsible for defining voice and tone, copywriting, transactional email design, alerts, notifications and branding. In every sprint I ran design and functional QA, reviewing alerts, mechanisms and features in test environments.</p>
+        <p class="mb-4 leading-relaxed">Research was central to the work: interviews, benchmarks, analysis with Hotjar, PostHog and HubSpot, and usability testing. I used AI to process that information (synthesize interviews, group patterns and organize findings) and bring concrete conclusions to business and product decisions.</p>
+      </div>
+    </section>
+
+    <!-- 2. PROBLEMA E IMPACTO -->
+    <section id="problema" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">2. Problem and impact</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-slate-100 p-6 rounded-2xl border border-slate-200">
+          <h3 class="font-fragment-glare font-semibold text-slate-800 text-lg mb-3">Friction in onboarding</h3>
+          <p class="text-slate-600 leading-relaxed">I found that 70% of users got stuck at the SMS verification code and did not complete sign-up. I proposed removing that step and implementing Google and Apple sign-up. The result was a 30% increase in onboarding conversion.</p>
+        </div>
+        <div class="bg-slate-100 p-6 rounded-2xl border border-slate-200">
+          <h3 class="font-fragment-glare font-semibold text-slate-800 text-lg mb-3">No design system</h3>
+          <p class="text-slate-600 leading-relaxed">There was no unified design system, which caused visual and experience inconsistencies across the internal backoffice, the merchant panel and the cardholder app.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INVESTIGACIÓN -->
+    <section id="investigacion" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">3. Research and key insights</h2>
+      <div class="space-y-4">
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <p class="text-slate-600 leading-relaxed">Interviews with KAMs, Customer Success and end customers to understand pain points in the payment and sign-up flow.</p>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <p class="text-slate-600 leading-relaxed">Competitor benchmarks and data analysis with <strong>Hotjar</strong>, <strong>PostHog</strong> and HubSpot (heatmaps, screen recordings, Likert and NPS surveys).</p>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <p class="text-slate-600 leading-relaxed">Usability testing with <strong>Maze</strong> and <strong>Useberry</strong> to validate prototypes before development.</p>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <p class="text-slate-600 leading-relaxed"><strong>AI applied to research:</strong> I used models to process interviews and surveys, group patterns and contrast findings with product data.</p>
+        </div>
+      </div>
+      <div class="mt-8 p-6 bg-slate-50 rounded-2xl border border-slate-100">
+        <p class="font-fragment-glare font-semibold text-slate-800 mb-2">Key insight:</p>
+        <p class="text-slate-600 leading-relaxed">The SMS verification code was the main reason users dropped off. They were looking for a faster, more reliable way to create their account.</p>
+      </div>
+    </section>
+
+    <!-- 4. DECISIONES DE DISEÑO -->
+    <section id="decisiones" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">4. Design decisions</h2>
+      <div class="space-y-8">
+        <div class="flex flex-col md:flex-row gap-8 items-start">
+          <div class="w-full md:w-1/3">
+            <h3 class="font-fragment-glare font-bold text-slate-800 text-xl mb-2">Google and Apple sign-up</h3>
+            <p class="text-slate-600 leading-relaxed">I proposed and led the addition of sign-up through Google and Apple accounts (social login) to remove the verification code step and speed up onboarding.</p>
+          </div>
+          <div class="w-full md:w-2/3">
+            <img class="rounded-2xl shadow-md border border-slate-200" src="../src/img/ionixpayments/Ipayments-1.png" alt="Sign-up screen with Google and Apple in Ionix Payments" width="2858" height="1620" loading="lazy" decoding="async">
+            <img class="mt-6 rounded-2xl shadow-md border border-slate-200" src="../src/img/ionixpayments/apple-register.png" alt="Sign in with Apple in Ionix Payments" width="2866" height="1621" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row gap-8 items-start md:flex-row-reverse">
+          <div class="w-full md:w-1/3">
+            <h3 class="font-fragment-glare font-bold text-slate-800 text-xl mb-2">Design System from scratch</h3>
+            <p class="text-slate-600 leading-relaxed">I built a design system based on atomic design, with color tokens, typography, reusable components, variables and documentation to guarantee consistency across products.</p>
+          </div>
+          <div class="w-full md:w-2/3">
+            <div class="rounded-2xl shadow-md border border-slate-200 bg-white p-6 flex flex-col gap-4 max-h-[420px] overflow-y-auto">
+              <!-- Tokens de color -->
+              <div class="grid grid-cols-3 gap-3">
+                <div class="h-12 rounded-xl bg-[#d54300]"></div>
+                <div class="h-12 rounded-xl bg-[#004fff]"></div>
+                <div class="h-12 rounded-xl bg-[#0f172a]"></div>
+                <div class="h-12 rounded-xl bg-slate-100"></div>
+                <div class="h-12 rounded-xl bg-[#d54300] opacity-10"></div>
+                <div class="h-12 rounded-xl bg-[#004fff] opacity-10"></div>
+              </div>
+              <!-- Tipografía -->
+              <div class="flex gap-4 text-sm">
+                <span class="font-semibold text-slate-800">H1 / Inter</span>
+                <span class="text-slate-600">Main heading</span>
+                <span class="text-slate-500 font-medium">Body text regular</span>
+              </div>
+              <!-- Iconos -->
+              <div class="flex gap-4 text-slate-600 text-sm">
+                <div class="flex items-center gap-1.5">
+                  <img src="../src/img/icons/cardholder.svg" alt="User icon" class="w-4 h-4 text-[#d54300]" width="32" height="32" loading="lazy" decoding="async">
+                  <span>User</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <img src="../src/img/icons/check-fat.svg" alt="Success icon" class="w-4 h-4 text-[#004fff]" width="32" height="32" loading="lazy" decoding="async">
+                  <span>Success</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <img src="../src/img/icons/chart-line-up.svg" alt="Information icon" class="w-4 h-4 text-slate-600" width="32" height="32" loading="lazy" decoding="async">
+                  <span>Information</span>
+                </div>
+              </div>
+              <!-- Componente tarjeta -->
+              <div class="flex items-center gap-4 p-3 bg-slate-50 rounded-lg border border-slate-100">
+                <div class="w-8 h-8 rounded-full bg-[#d54300] flex items-center justify-center font-bold">
+                  <img src="../src/img/icons/cardholder.svg" alt="Card icon" class="w-3 h-3" style="filter: brightness(0) invert(1);" width="32" height="32" loading="lazy" decoding="async">
+                </div>
+                <div class="text-sm text-slate-900 font-medium">Cardholder data</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row gap-8 items-start">
+          <div class="w-full md:w-1/3">
+            <h3 class="font-fragment-glare font-bold text-slate-800 text-xl mb-2">Unified voice, tone and copywriting</h3>
+            <p class="text-slate-600 leading-relaxed">I defined the product's voice and tone and wrote the copy for emails, alerts and notifications so the experience was consistent across all touchpoints.</p>
+          </div>
+          <div class="w-full md:w-2/3">
+            <div class="rounded-2xl shadow-md border border-slate-200 bg-white p-6 flex flex-col gap-4">
+              <h4 class="font-bold text-slate-800 text-lg">Onboarding for Chile and Colombia</h4>
+              <div class="flex gap-6 items-center">
+                <div class="flex flex-col items-center">
+                  <div class="text-3xl mb-1">🇨🇱</div>
+                  <span class="text-sm font-semibold text-slate-700">Chile</span>
+                </div>
+                <div class="flex flex-col items-center">
+                  <div class="text-3xl mb-1">🇨🇴</div>
+                  <span class="text-sm font-semibold text-slate-700">Colombia</span>
+                </div>
+                <div class="flex flex-col items-center">
+                  <div class="w-10 h-10 rounded bg-slate-100 flex items-center justify-center border border-slate-200">
+                    <span class="text-2xl">📖</span>
+                  </div>
+                  <span class="text-sm font-semibold text-slate-700 mt-1">Guide</span>
+                </div>
+              </div>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                I designed onboarding for two countries with different regulations. Each form was tailored to the legal requirements of Chile and Colombia, including specific fields and validations for each market.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SOLUCIÓN -->
+    <section id="solucion" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">5. Solution</h2>
+      <p class="text-slate-600 leading-relaxed mb-8">The following flows and modules were designed and prototyped (low and high fidelity):</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+          <h4 class="font-fragment-glare font-semibold text-slate-800 mb-2">Onboarding</h4>
+          <p class="text-sm text-slate-600">Google/Apple sign-up, simplified verification and account activation.</p>
+        </div>
+        <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+          <h4 class="font-fragment-glare font-semibold text-slate-800 mb-2">Payments and subscriptions</h4>
+          <p class="text-sm text-slate-600">Checkouts, recurring payments and payment links for merchants.</p>
+        </div>
+        <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+          <h4 class="font-fragment-glare font-semibold text-slate-800 mb-2">Backoffice and panel</h4>
+          <p class="text-sm text-slate-600">Admin panel for cardholders and internal backoffice for Customer Success.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANTALLAS ADICIONALES -->
+    <section id="pantallas" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">Additional screens</h2>
+      <div class="grid md:grid-cols-2 gap-6 mt-8">
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
+          <img src="../src/img/ionixpayments/anul.png" alt="Payment reversal" class="w-full h-auto object-contain mx-auto p-4" width="2994" height="1648" loading="lazy" decoding="async">
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
+          <img src="../src/img/ionixpayments/plan.png" alt="Payment plan" class="w-full h-auto object-contain mx-auto p-4" width="2658" height="1640" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- CHECKOUT REDISEÑADO -->
+    <section id="checkout" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">Redesigned payment checkout</h2>
+      <div class="flex flex-col md:flex-row gap-8 items-start">
+        <div class="w-full md:w-2/3">
+          <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center">
+            <img src="../src/img/ionixpayments/checkout-IP.png" alt="Redesigned Ionix Payments checkout" class="w-full h-auto object-contain mx-auto p-6" width="2886" height="1608" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="w-full md:w-1/3">
+          <p class="text-slate-600 leading-relaxed mb-4">We evaluated the checkout with users and, given the poor results, I decided to redesign it completely. This brought better results, and merchants began using Payment Link much more after the implementation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. RESULTADOS -->
+    <section id="resultados" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">6. Results</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="p-8 bg-orange-50 rounded-2xl border border-orange-100 text-center">
+          <p class="text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider mb-2">Onboarding conversion</p>
+          <p class="text-3xl font-fragment-glare font-extrabold text-orange-800">+30%</p>
+          <p class="text-xs text-slate-500 mt-2">Google and Apple sign-up and redesigned flows</p>
+        </div>
+        <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 text-center">
+          <p class="text-xs font-fragment-glare font-semibold text-slate-600 uppercase tracking-wider mb-2">Platform registrations</p>
+          <p class="text-3xl font-fragment-glare font-extrabold text-slate-800">+40%</p>
+          <p class="text-xs text-slate-500 mt-2">Active user growth</p>
+        </div>
+      </div>
+      <p class="text-slate-600 leading-relaxed mt-8">The products are in production and are currently used by merchants and cardholders of the gateway.</p>
+    </section>
+
+    <div class="text-center mt-16 md:mt-20 pt-8 border-t-2 border-slate-200">
+      <p class="text-slate-600 text-sm md:text-base leading-relaxed max-w-2xl mx-auto mb-6">
+        With this redesign, Ionix Payments closed an important chapter: a unified design system, frictionless onboarding and a checkout merchants actually use. The product is in production and keeps delivering excellent results.
+      </p>
+      <a href="index.html#casos-de-estudio" class="inline-flex items-center gap-2 font-fragment-glare font-semibold text-red-700 hover:text-orange-600 transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg> View other projects
+      </a>
+          <p class="mt-8 text-sm text-slate-500">
+        Want to work together? <a href="contact.html" class="font-medium text-slate-800 underline decoration-slate-300 underline-offset-4 transition-colors hover:text-slate-600">Let's talk</a>
+      </p>
+    </div>
+
+  </main>
+
+  <!-- Navegación flotante de secciones -->
+  <nav class="section-nav" aria-label="Page sections">
+    <a href="#resumen">Overview</a>
+    <a href="#problema">Problem and impact</a>
+    <a href="#investigacion">Research and key insights</a>
+    <a href="#decisiones">Design decisions</a>
+    <a href="#solucion">Solution</a>
+    <a href="#pantallas">Additional screens</a>
+    <a href="#checkout">Redesigned payment checkout</a>
+    <a href="#resultados">Results</a>
+  </nav>
+
+  <!-- Menú de secciones para pantallas angostas -->
+  <div class="section-menu">
+    <nav id="section-menu-panel" class="section-menu-panel" aria-label="Page sections" hidden></nav>
+    <button type="button" class="section-menu-toggle" aria-expanded="false" aria-controls="section-menu-panel" aria-label="Open sections menu">
+      <span>Sections</span>
+      <span class="section-menu-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </span>
+    </button>
+  </div>
+
+  <script>
+    // Navegación flotante de secciones
+    (() => {
+      const nav = document.querySelector('.section-nav');
+      const menu = document.querySelector('.section-menu');
+      const toggle = document.querySelector('.section-menu-toggle');
+      const menuPanel = document.getElementById('section-menu-panel');
+
+      if (!nav) return;
+
+      const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
+
+      // Genera la lista del menú móvil a partir de la navegación de escritorio
+      if (menuPanel && navLinks.length) {
+        menuPanel.replaceChildren();
+        navLinks.forEach((link) => {
+          const item = document.createElement('a');
+          item.href = link.getAttribute('href');
+          item.textContent = link.textContent;
+          menuPanel.appendChild(item);
+        });
+      }
+
+      const items = navLinks
+        .map((link) => ({
+          href: link.getAttribute('href'),
+          section: document.querySelector(link.getAttribute('href')),
+        }))
+        .filter((item) => item.section);
+
+      const triggerSelector = nav.dataset.navTrigger;
+      const trigger = triggerSelector ? document.querySelector(triggerSelector) : (items[0] ? items[0].section : null);
+
+      let pinnedHref = null;
+      let autoScrollTarget = null;
+      let autoScrollTimer = null;
+      let isAutoScrolling = false;
+
+      const closeMenu = () => {
+        if (!menuPanel || !toggle) return;
+        menuPanel.hidden = true;
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open sections menu');
+      };
+
+      const setActive = (href) => {
+        document.querySelectorAll('.section-nav a, .section-menu-panel a').forEach((link) => {
+          if (link.getAttribute('href') === href) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      const updateActive = () => {
+        if (!items.length) return;
+        const showLine = window.innerHeight * 0.45;
+        const switchLine = window.innerHeight * 0.4;
+        const isVisible = trigger ? trigger.getBoundingClientRect().top <= showLine : false;
+
+        nav.classList.toggle('is-visible', isVisible);
+        if (menu) menu.classList.toggle('is-visible', isVisible);
+        if (!isVisible) closeMenu();
+
+        // Mantiene marcado el enlace elegido mientras dura el desplazamiento automático
+        if (pinnedHref) {
+          setActive(pinnedHref);
+          return;
+        }
+
+        let current = items[0];
+        for (const item of items) {
+          if (item.section.getBoundingClientRect().top <= switchLine) {
+            current = item;
+          }
+        }
+
+        const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        if (atBottom) current = items[items.length - 1];
+
+        setActive(current.href);
+      };
+
+      // Lleva la sección elegida a la zona media de la pantalla y la deja marcada
+      const goToSection = (event) => {
+        const link = event.target.closest('a[href^="#"]');
+        if (!link) return;
+
+        const href = link.getAttribute('href');
+        const target = document.querySelector(href);
+        if (!target) return;
+
+        event.preventDefault();
+        closeMenu();
+        pinnedHref = href;
+        setActive(href);
+
+        if (history.pushState) history.pushState(null, '', href);
+
+        const top = window.scrollY + target.getBoundingClientRect().top - window.innerHeight * 0.4;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        autoScrollTarget = Math.max(0, Math.min(top, maxScroll));
+        isAutoScrolling = true;
+        clearTimeout(autoScrollTimer);
+        autoScrollTimer = setTimeout(() => {
+          isAutoScrolling = false;
+        }, 2500);
+
+        window.scrollTo({
+          top: autoScrollTarget,
+          behavior: 'smooth',
+        });
+
+        updateActive();
+      };
+
+      nav.addEventListener('click', goToSection);
+      if (menuPanel) menuPanel.addEventListener('click', goToSection);
+
+      const clearPin = () => {
+        pinnedHref = null;
+      };
+
+      window.addEventListener('wheel', clearPin, { passive: true });
+      window.addEventListener('touchstart', clearPin, { passive: true });
+      window.addEventListener('pointerdown', clearPin);
+      window.addEventListener('keydown', clearPin);
+
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        // Un scroll manual posterior retoma el scroll-spy normal
+        if (!isAutoScrolling && pinnedHref && (autoScrollTarget === null || Math.abs(window.scrollY - autoScrollTarget) > 2)) {
+          pinnedHref = null;
+        }
+        if (isAutoScrolling && autoScrollTarget !== null && Math.abs(window.scrollY - autoScrollTarget) <= 2) {
+          isAutoScrolling = false;
+        }
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          updateActive();
+          ticking = false;
+        });
+      }, { passive: true });
+
+      window.addEventListener('resize', updateActive);
+      window.addEventListener('hashchange', updateActive);
+      updateActive();
+
+      // Menú desplegable de secciones en pantallas angostas
+      if (menu && toggle && menuPanel) {
+        toggle.addEventListener('click', () => {
+          if (!menuPanel.hidden) {
+            closeMenu();
+          } else {
+            menuPanel.hidden = false;
+            toggle.setAttribute('aria-expanded', 'true');
+            toggle.setAttribute('aria-label', 'Close sections menu');
+          }
+        });
+
+        document.addEventListener('click', (event) => {
+          if (!menuPanel.hidden && !menu.contains(event.target)) closeMenu();
+        });
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && !menuPanel.hidden) {
+            closeMenu();
+            toggle.focus();
+          }
+        });
+
+        const desktop = window.matchMedia('(min-width: 1280px)');
+        desktop.addEventListener('change', (event) => {
+          if (event.matches) closeMenu();
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case study: Micopiloto APP | Sebastián González</title>
+  <meta name="description" content="Micopiloto APP case study: a mobile app for drivers, designed end to end by Sebastián González.">
+  <link rel="canonical" href="https://www.sbgnz.cl/en/micopiloto.html">
+  <link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/micopiloto.html">
+  <link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/micopiloto.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Sebastián González">
+  <meta property="og:title" content="Case study: Micopiloto APP | Sebastián González">
+  <meta property="og:description" content="Micopiloto APP case study: a mobile app for drivers, designed end to end by Sebastián González.">
+  <meta property="og:url" content="https://www.sbgnz.cl/en/micopiloto.html">
+  <meta property="og:image" content="https://www.sbgnz.cl/src/img/mic/app_devices-472107255.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Case study: Micopiloto APP | Sebastián González">
+  <meta name="twitter:description" content="Micopiloto APP case study: a mobile app for drivers, designed end to end by Sebastián González.">
+  <meta name="twitter:image" content="https://www.sbgnz.cl/src/img/mic/app_devices-472107255.png">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-icon-180x180.png">
+  <link rel="manifest" href="../manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="../ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="../src/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../src/theme.js"></script>
+  <link rel="stylesheet" href="../dist/output.css">
+</head>
+<body class="antialiased background-index">
+
+  <!-- Header simple -->
+  <header class="absolute right-5 top-5 pl-5">
+    <nav class="flex items-center gap-0.5 sm:gap-1" aria-label="Main">
+      <a class="rounded-lg px-2 py-2 font-fragment-glare text-[15px] font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200 sm:text-lg" href="index.html"><span class="sm:hidden">← Home</span><span class="hidden sm:inline">← Back to home</span></a>
+      <a class="hidden rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200 sm:inline" href="contact.html">Contact</a>
+      <a class="inline-flex h-9 w-9 items-center justify-center rounded-lg transition-all duration-300 hover:bg-stone-200" href="https://www.linkedin.com/in/sbgnz/" target="_blank" rel="noopener noreferrer" aria-label="Sebastián González on LinkedIn (opens in a new tab)"><img src="../src/img/icons/linkedin-brand.svg" alt="" width="32" height="32" class="h-5 w-5" decoding="async"></a>
+      <button type="button" data-theme-toggle class="inline-flex h-9 w-9 items-center justify-center rounded-lg text-slate-900 transition-all duration-300 hover:bg-stone-200" aria-label="Change theme"><svg class="theme-icon theme-icon-sun h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-icon theme-icon-moon h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+    </nav>
+  </header>
+
+  <main class="container max-w-4xl mx-auto px-5 pt-24 md:pt-32 pb-20">
+
+    <!-- HERO DEL CASO -->
+    <div class="text-center mb-16 md:mb-24">
+      <span class="inline-block px-3 py-1 mb-4 text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider bg-orange-100 rounded-full">
+        Case study · Mobile app
+      </span>
+      <h1 class="font-fragment-glare font-extrabold text-slate-800 text-3xl md:text-5xl leading-tight md:leading-tight mb-6">
+        Micopiloto APP
+      </h1>
+      <p class="text-slate-600 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+        Native mobile app (iOS and Android) for drivers: refueling, tank discounts and Enex benefits management.
+      </p>
+      <p class="text-slate-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed mt-4">
+        Built from scratch: design system, UX flows, voice and tone, and coordination with development teams and management.
+      </p>
+    </div>
+
+    <!-- META DEL PROYECTO -->
+    <section class="grid md:grid-cols-4 gap-6 mb-16 md:mb-24 border-b-2 border-slate-200 pb-8">
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Product</p>
+        <p class="text-slate-800 font-medium">Mobile app for drivers / Automotive</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Context</p>
+        <p class="text-slate-800 font-medium">Native iOS and Android app · Enex (Chile)</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Role</p>
+        <p class="text-slate-800 font-medium">Product Designer · Built from scratch</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Year</p>
+        <p class="text-slate-800 font-medium">2023</p>
+      </div>
+    </section>
+
+    <!-- 1. RESUMEN GENERAL -->
+    <section id="resumen" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">1. Overview</h2>
+      <div class="max-w-none">
+        <p class="mb-4 leading-relaxed">Micopiloto is a native mobile app for drivers that lets them refuel, get tank discounts and manage Enex benefits. I worked on its construction inside the Micopiloto squad at IONIX. When I took over the project in early 2023, nothing existed: there was no design system, no design definitions, no voice and tone, and no clear flows.</p>
+        <p class="mb-4 leading-relaxed">The challenge was to build an app from scratch for two platforms (iOS and Android) separately, ensuring a consistent experience and smooth user flows.</p>
+      </div>
+    </section>
+
+    <!-- 2. LO QUE SE HIZO -->
+    <section id="construccion" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">2. Built from scratch</h2>
+      <div class="space-y-6">
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Design System from scratch</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">I first built the design system to establish the visual and component foundations before designing any screens.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">UX flows</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">I designed user flows based on UX best practices, adapted to each mobile platform.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Voice and tone</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">I defined the product's voice and tone so that communication with users was consistent throughout the app.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Native iOS and Android app</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Everything was designed separately for iOS and Android, respecting each platform's particularities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COORDINACIÓN -->
+    <section id="coordinacion" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">3. Coordination with teams</h2>
+      <div class="space-y-6">
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Communication with developers</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">I set up communication sessions with the iOS and Android developers to ensure designs were technically feasible and implemented correctly.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center shrink-0 text-xs font-bold text-orange-700">
+            <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-800 text-sm">Meetings with Enex management</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">I held regular meetings with Enex management to gather requirements and propose improvements to the app's flows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMÁGENES -->
+    <section id="capturas" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">4. Project screenshots</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center min-h-[320px]">
+          <img src="../src/img/mic/app_devices-472107255.png" alt="Micopiloto APP on mobile devices" class="w-full h-full object-contain p-4" width="950" height="1314" loading="lazy" decoding="async">
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center min-h-[320px]">
+          <img src="../src/img/mic/btn-banco.png" alt="Micopiloto bank button" class="w-full h-full object-contain p-4" width="985" height="1505" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <div class="text-center mt-16 md:mt-20 pt-8 border-t-2 border-slate-200">
+      <p class="text-slate-600 text-sm md:text-base leading-relaxed max-w-2xl mx-auto mb-6">
+        With this work, Micopiloto went from having nothing defined to having a functional native mobile app, its own design system, clear flows and a consistent brand voice, ready to be used by Enex drivers.
+      </p>
+      <a href="index.html#casos-de-estudio" class="inline-flex items-center gap-2 font-fragment-glare font-semibold text-red-700 hover:text-orange-600 transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg> View other projects
+      </a>
+          <p class="mt-8 text-sm text-slate-500">
+        Want to work together? <a href="contact.html" class="font-medium text-slate-800 underline decoration-slate-300 underline-offset-4 transition-colors hover:text-slate-600">Let's talk</a>
+      </p>
+    </div>
+
+  </main>
+
+  <!-- Navegación flotante de secciones -->
+  <nav class="section-nav" aria-label="Page sections">
+    <a href="#resumen">Overview</a>
+    <a href="#construccion">Built from scratch</a>
+    <a href="#coordinacion">Coordination with teams</a>
+    <a href="#capturas">Project screenshots</a>
+  </nav>
+
+  <!-- Menú de secciones para pantallas angostas -->
+  <div class="section-menu">
+    <nav id="section-menu-panel" class="section-menu-panel" aria-label="Page sections" hidden></nav>
+    <button type="button" class="section-menu-toggle" aria-expanded="false" aria-controls="section-menu-panel" aria-label="Open sections menu">
+      <span>Sections</span>
+      <span class="section-menu-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </span>
+    </button>
+  </div>
+
+  <script>
+    // Navegación flotante de secciones
+    (() => {
+      const nav = document.querySelector('.section-nav');
+      const menu = document.querySelector('.section-menu');
+      const toggle = document.querySelector('.section-menu-toggle');
+      const menuPanel = document.getElementById('section-menu-panel');
+
+      if (!nav) return;
+
+      const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
+
+      // Genera la lista del menú móvil a partir de la navegación de escritorio
+      if (menuPanel && navLinks.length) {
+        menuPanel.replaceChildren();
+        navLinks.forEach((link) => {
+          const item = document.createElement('a');
+          item.href = link.getAttribute('href');
+          item.textContent = link.textContent;
+          menuPanel.appendChild(item);
+        });
+      }
+
+      const items = navLinks
+        .map((link) => ({
+          href: link.getAttribute('href'),
+          section: document.querySelector(link.getAttribute('href')),
+        }))
+        .filter((item) => item.section);
+
+      const triggerSelector = nav.dataset.navTrigger;
+      const trigger = triggerSelector ? document.querySelector(triggerSelector) : (items[0] ? items[0].section : null);
+
+      let pinnedHref = null;
+      let autoScrollTarget = null;
+      let autoScrollTimer = null;
+      let isAutoScrolling = false;
+
+      const closeMenu = () => {
+        if (!menuPanel || !toggle) return;
+        menuPanel.hidden = true;
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open sections menu');
+      };
+
+      const setActive = (href) => {
+        document.querySelectorAll('.section-nav a, .section-menu-panel a').forEach((link) => {
+          if (link.getAttribute('href') === href) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      const updateActive = () => {
+        if (!items.length) return;
+        const showLine = window.innerHeight * 0.45;
+        const switchLine = window.innerHeight * 0.4;
+        const isVisible = trigger ? trigger.getBoundingClientRect().top <= showLine : false;
+
+        nav.classList.toggle('is-visible', isVisible);
+        if (menu) menu.classList.toggle('is-visible', isVisible);
+        if (!isVisible) closeMenu();
+
+        // Mantiene marcado el enlace elegido mientras dura el desplazamiento automático
+        if (pinnedHref) {
+          setActive(pinnedHref);
+          return;
+        }
+
+        let current = items[0];
+        for (const item of items) {
+          if (item.section.getBoundingClientRect().top <= switchLine) {
+            current = item;
+          }
+        }
+
+        const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        if (atBottom) current = items[items.length - 1];
+
+        setActive(current.href);
+      };
+
+      // Lleva la sección elegida a la zona media de la pantalla y la deja marcada
+      const goToSection = (event) => {
+        const link = event.target.closest('a[href^="#"]');
+        if (!link) return;
+
+        const href = link.getAttribute('href');
+        const target = document.querySelector(href);
+        if (!target) return;
+
+        event.preventDefault();
+        closeMenu();
+        pinnedHref = href;
+        setActive(href);
+
+        if (history.pushState) history.pushState(null, '', href);
+
+        const top = window.scrollY + target.getBoundingClientRect().top - window.innerHeight * 0.4;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        autoScrollTarget = Math.max(0, Math.min(top, maxScroll));
+        isAutoScrolling = true;
+        clearTimeout(autoScrollTimer);
+        autoScrollTimer = setTimeout(() => {
+          isAutoScrolling = false;
+        }, 2500);
+
+        window.scrollTo({
+          top: autoScrollTarget,
+          behavior: 'smooth',
+        });
+
+        updateActive();
+      };
+
+      nav.addEventListener('click', goToSection);
+      if (menuPanel) menuPanel.addEventListener('click', goToSection);
+
+      const clearPin = () => {
+        pinnedHref = null;
+      };
+
+      window.addEventListener('wheel', clearPin, { passive: true });
+      window.addEventListener('touchstart', clearPin, { passive: true });
+      window.addEventListener('pointerdown', clearPin);
+      window.addEventListener('keydown', clearPin);
+
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        // Un scroll manual posterior retoma el scroll-spy normal
+        if (!isAutoScrolling && pinnedHref && (autoScrollTarget === null || Math.abs(window.scrollY - autoScrollTarget) > 2)) {
+          pinnedHref = null;
+        }
+        if (isAutoScrolling && autoScrollTarget !== null && Math.abs(window.scrollY - autoScrollTarget) <= 2) {
+          isAutoScrolling = false;
+        }
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          updateActive();
+          ticking = false;
+        });
+      }, { passive: true });
+
+      window.addEventListener('resize', updateActive);
+      window.addEventListener('hashchange', updateActive);
+      updateActive();
+
+      // Menú desplegable de secciones en pantallas angostas
+      if (menu && toggle && menuPanel) {
+        toggle.addEventListener('click', () => {
+          if (!menuPanel.hidden) {
+            closeMenu();
+          } else {
+            menuPanel.hidden = false;
+            toggle.setAttribute('aria-expanded', 'true');
+            toggle.setAttribute('aria-label', 'Close sections menu');
+          }
+        });
+
+        document.addEventListener('click', (event) => {
+          if (!menuPanel.hidden && !menu.contains(event.target)) closeMenu();
+        });
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && !menuPanel.hidden) {
+            closeMenu();
+            toggle.focus();
+          }
+        });
+
+        const desktop = window.matchMedia('(min-width: 1280px)');
+        desktop.addEventListener('change', (event) => {
+          if (event.matches) closeMenu();
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>

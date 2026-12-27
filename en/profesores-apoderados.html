@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case study: Teachers and Guardians | Sebastián González</title>
+  <meta name="description" content="Teachers and Guardians case study: a web system for teachers and a mobile app for guardians, designed by Sebastián González.">
+  <link rel="canonical" href="https://www.sbgnz.cl/en/profesores-apoderados.html">
+  <link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/profesores-apoderados.html">
+  <link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/profesores-apoderados.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Sebastián González">
+  <meta property="og:title" content="Case study: Teachers and Guardians | Sebastián González">
+  <meta property="og:description" content="Teachers and Guardians case study: a web system for teachers and a mobile app for guardians, designed by Sebastián González.">
+  <meta property="og:url" content="https://www.sbgnz.cl/en/profesores-apoderados.html">
+  <meta property="og:image" content="https://www.sbgnz.cl/src/img/akademos/Akademos app/apoderados-app-screen_1.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Case study: Teachers and Guardians | Sebastián González">
+  <meta name="twitter:description" content="Teachers and Guardians case study: a web system for teachers and a mobile app for guardians, designed by Sebastián González.">
+  <meta name="twitter:image" content="https://www.sbgnz.cl/src/img/akademos/Akademos app/apoderados-app-screen_1.png">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-icon-180x180.png">
+  <link rel="manifest" href="../manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="../ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="../src/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../src/theme.js"></script>
+  <link rel="stylesheet" href="../dist/output.css">
+</head>
+<body class="antialiased background-index">
+
+  <!-- Header simple -->
+  <header class="absolute right-5 top-5 pl-5">
+    <nav class="flex items-center gap-0.5 sm:gap-1" aria-label="Main">
+      <a class="rounded-lg px-2 py-2 font-fragment-glare text-[15px] font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200 sm:text-lg" href="index.html"><span class="sm:hidden">← Home</span><span class="hidden sm:inline">← Back to home</span></a>
+      <a class="hidden rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200 sm:inline" href="contact.html">Contact</a>
+      <a class="inline-flex h-9 w-9 items-center justify-center rounded-lg transition-all duration-300 hover:bg-stone-200" href="https://www.linkedin.com/in/sbgnz/" target="_blank" rel="noopener noreferrer" aria-label="Sebastián González on LinkedIn (opens in a new tab)"><img src="../src/img/icons/linkedin-brand.svg" alt="" width="32" height="32" class="h-5 w-5" decoding="async"></a>
+      <button type="button" data-theme-toggle class="inline-flex h-9 w-9 items-center justify-center rounded-lg text-slate-900 transition-all duration-300 hover:bg-stone-200" aria-label="Change theme"><svg class="theme-icon theme-icon-sun h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-icon theme-icon-moon h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+    </nav>
+  </header>
+
+  <main class="container max-w-4xl mx-auto px-5 pt-24 md:pt-32 pb-20">
+
+    <!-- HERO DEL CASO -->
+    <div class="text-center mb-16 md:mb-24">
+      <span class="inline-block px-3 py-1 mb-4 text-xs font-fragment-glare font-semibold text-orange-700 uppercase tracking-wider bg-orange-100 rounded-full">
+        Case study · Education
+      </span>
+      <h1 class="font-fragment-glare font-extrabold text-slate-800 text-3xl md:text-5xl leading-tight md:leading-tight mb-6">
+        Teachers and Guardians
+      </h1>
+      <p class="text-slate-600 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+        Web system for school management and mobile app for guardians. An ambitious project that stalled.
+      </p>
+      <p class="text-slate-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed mt-4">
+        Two related products: an app for guardians to follow their children's schooling, and a web system for teachers and principals to manage information.
+      </p>
+    </div>
+
+    <!-- META DEL PROYECTO -->
+    <section class="grid md:grid-cols-4 gap-6 mb-16 md:mb-24 border-b-2 border-slate-200 pb-8">
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Product</p>
+        <p class="text-slate-800 font-medium">Mobile app + Web system / Education</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Context</p>
+        <p class="text-slate-800 font-medium">School project (Chile)</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Role</p>
+        <p class="text-slate-800 font-medium">Product Designer</p>
+      </div>
+      <div>
+        <p class="text-xs font-fragment-glare font-semibold text-slate-500 uppercase tracking-wider mb-1">Status</p>
+        <p class="text-slate-800 font-medium">In development / Stalled</p>
+      </div>
+    </section>
+
+    <!-- 1. RESUMEN GENERAL -->
+    <section id="resumen" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">1. Overview</h2>
+      <div class="max-w-none">
+        <p class="mb-4 leading-relaxed">This project includes two linked products: a mobile app for guardians and a web system for teachers and principals. Both aim to make school life communication and management easier.</p>
+        <p class="mb-4 leading-relaxed">The mobile app lets parents track their children's grades, attendance and notes in one place. The web system lets teachers and principals enter the information that will be shown in the institutional mobile app.</p>
+        <p class="mb-4 leading-relaxed">It is an ambitious project that stalled, but it serves as a reference for education product design.</p>
+      </div>
+    </section>
+
+    <!-- 2. APP MÓVIL PARA APOADERADOS -->
+    <section id="app-movil" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">2. Mobile app for guardians</h2>
+      <div class="max-w-none">
+        <p class="mb-4 leading-relaxed">An app for guardians to track their children's grades, attendance and notes in one place. I designed it with a school principal from Linares, who provided all the feedback to move forward, and an MVP was built in Angular + Ionic. We added AI-driven alerts: personalized messages that notify parents when a student needs support. The project did not continue due to time constraints.</p>
+        <p class="mb-4 leading-relaxed"><strong>User persona:</strong> Working adult aged 30 to 45, uses social apps (TikTok, Facebook, YouTube), has 1–2 school-age children and is concerned about their school situation (low grades, school violence).</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 mt-8">
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
+          <img src="../src/img/akademos/Akademos app/apoderados-app-screen_1.png" alt="Guardians app - Screen 1" class="w-full h-auto object-contain mx-auto p-4" width="500" height="1000" loading="lazy" decoding="async">
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
+          <img src="../src/img/akademos/Akademos app/apoderados-app_screen_2.png" alt="Guardians app - Screen 2" class="w-full h-auto object-contain mx-auto p-4" width="500" height="1000" loading="lazy" decoding="async">
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
+          <img src="../src/img/akademos/Akademos app/apoderados-app_screen_3.png" alt="Guardians app - Screen 3" class="w-full h-auto object-contain mx-auto p-4" width="500" height="1000" loading="lazy" decoding="async">
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
+          <img src="../src/img/akademos/Akademos app/portafolio-img_2.png" alt="Guardians app - Screen 4" class="w-full h-auto object-contain mx-auto p-4" width="712" height="1269" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SISTEMA WEB PARA PROFESORES -->
+    <section id="sistema-web" class="mb-16 md:mb-24">
+      <h2 class="font-fragment-glare font-bold text-slate-800 text-2xl md:text-3xl mb-6 border-l-4 border-red-700 pl-4">3. Web system for teachers</h2>
+      <div class="max-w-none">
+        <p class="mb-4 leading-relaxed">Web system for teachers and/or principals to enter the information shown in the institutional mobile app (also for personal use). It lets them upload student lists from .xls files, create subjects and study plans, enter grades, and more.</p>
+      </div>
+      <div class="flex flex-col gap-6 mt-8">
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
+          <img src="../src/img/akademos/Akademos web/portafolio-img_6.png" alt="Teachers web system - Screen 1" class="w-full h-auto object-contain mx-auto p-4" width="3808" height="1906" loading="lazy" decoding="async">
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white flex items-center justify-center max-h-[500px]">
+          <img src="../src/img/akademos/Akademos web/portafolio-img_7.png" alt="Teachers web system - Screen 2" class="w-full h-auto object-contain mx-auto p-4" width="3808" height="1916" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <div class="text-center mt-16 md:mt-20 pt-8 border-t-2 border-slate-200">
+      <p class="text-slate-600 text-sm md:text-base leading-relaxed max-w-2xl mx-auto mb-6">
+        An ambitious education project that stalled, but laid the groundwork for smoother communication between schools, teachers and guardians.
+      </p>
+      <a href="index.html#casos-de-estudio" class="inline-flex items-center gap-2 font-fragment-glare font-semibold text-red-700 hover:text-orange-600 transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg> View other projects
+      </a>
+          <p class="mt-8 text-sm text-slate-500">
+        Want to work together? <a href="contact.html" class="font-medium text-slate-800 underline decoration-slate-300 underline-offset-4 transition-colors hover:text-slate-600">Let's talk</a>
+      </p>
+    </div>
+
+  </main>
+
+  <!-- Navegación flotante de secciones -->
+  <nav class="section-nav" aria-label="Page sections">
+    <a href="#resumen">Overview</a>
+    <a href="#app-movil">Mobile app for guardians</a>
+    <a href="#sistema-web">Web system for teachers</a>
+  </nav>
+
+  <!-- Menú de secciones para pantallas angostas -->
+  <div class="section-menu">
+    <nav id="section-menu-panel" class="section-menu-panel" aria-label="Page sections" hidden></nav>
+    <button type="button" class="section-menu-toggle" aria-expanded="false" aria-controls="section-menu-panel" aria-label="Open sections menu">
+      <span>Sections</span>
+      <span class="section-menu-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </span>
+    </button>
+  </div>
+
+  <script>
+    // Navegación flotante de secciones
+    (() => {
+      const nav = document.querySelector('.section-nav');
+      const menu = document.querySelector('.section-menu');
+      const toggle = document.querySelector('.section-menu-toggle');
+      const menuPanel = document.getElementById('section-menu-panel');
+
+      if (!nav) return;
+
+      const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
+
+      // Genera la lista del menú móvil a partir de la navegación de escritorio
+      if (menuPanel && navLinks.length) {
+        menuPanel.replaceChildren();
+        navLinks.forEach((link) => {
+          const item = document.createElement('a');
+          item.href = link.getAttribute('href');
+          item.textContent = link.textContent;
+          menuPanel.appendChild(item);
+        });
+      }
+
+      const items = navLinks
+        .map((link) => ({
+          href: link.getAttribute('href'),
+          section: document.querySelector(link.getAttribute('href')),
+        }))
+        .filter((item) => item.section);
+
+      const triggerSelector = nav.dataset.navTrigger;
+      const trigger = triggerSelector ? document.querySelector(triggerSelector) : (items[0] ? items[0].section : null);
+
+      let pinnedHref = null;
+      let autoScrollTarget = null;
+      let autoScrollTimer = null;
+      let isAutoScrolling = false;
+
+      const closeMenu = () => {
+        if (!menuPanel || !toggle) return;
+        menuPanel.hidden = true;
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open sections menu');
+      };
+
+      const setActive = (href) => {
+        document.querySelectorAll('.section-nav a, .section-menu-panel a').forEach((link) => {
+          if (link.getAttribute('href') === href) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      const updateActive = () => {
+        if (!items.length) return;
+        const showLine = window.innerHeight * 0.45;
+        const switchLine = window.innerHeight * 0.4;
+        const isVisible = trigger ? trigger.getBoundingClientRect().top <= showLine : false;
+
+        nav.classList.toggle('is-visible', isVisible);
+        if (menu) menu.classList.toggle('is-visible', isVisible);
+        if (!isVisible) closeMenu();
+
+        // Mantiene marcado el enlace elegido mientras dura el desplazamiento automático
+        if (pinnedHref) {
+          setActive(pinnedHref);
+          return;
+        }
+
+        let current = items[0];
+        for (const item of items) {
+          if (item.section.getBoundingClientRect().top <= switchLine) {
+            current = item;
+          }
+        }
+
+        const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        if (atBottom) current = items[items.length - 1];
+
+        setActive(current.href);
+      };
+
+      // Lleva la sección elegida a la zona media de la pantalla y la deja marcada
+      const goToSection = (event) => {
+        const link = event.target.closest('a[href^="#"]');
+        if (!link) return;
+
+        const href = link.getAttribute('href');
+        const target = document.querySelector(href);
+        if (!target) return;
+
+        event.preventDefault();
+        closeMenu();
+        pinnedHref = href;
+        setActive(href);
+
+        if (history.pushState) history.pushState(null, '', href);
+
+        const top = window.scrollY + target.getBoundingClientRect().top - window.innerHeight * 0.4;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        autoScrollTarget = Math.max(0, Math.min(top, maxScroll));
+        isAutoScrolling = true;
+        clearTimeout(autoScrollTimer);
+        autoScrollTimer = setTimeout(() => {
+          isAutoScrolling = false;
+        }, 2500);
+
+        window.scrollTo({
+          top: autoScrollTarget,
+          behavior: 'smooth',
+        });
+
+        updateActive();
+      };
+
+      nav.addEventListener('click', goToSection);
+      if (menuPanel) menuPanel.addEventListener('click', goToSection);
+
+      const clearPin = () => {
+        pinnedHref = null;
+      };
+
+      window.addEventListener('wheel', clearPin, { passive: true });
+      window.addEventListener('touchstart', clearPin, { passive: true });
+      window.addEventListener('pointerdown', clearPin);
+      window.addEventListener('keydown', clearPin);
+
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        // Un scroll manual posterior retoma el scroll-spy normal
+        if (!isAutoScrolling && pinnedHref && (autoScrollTarget === null || Math.abs(window.scrollY - autoScrollTarget) > 2)) {
+          pinnedHref = null;
+        }
+        if (isAutoScrolling && autoScrollTarget !== null && Math.abs(window.scrollY - autoScrollTarget) <= 2) {
+          isAutoScrolling = false;
+        }
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          updateActive();
+          ticking = false;
+        });
+      }, { passive: true });
+
+      window.addEventListener('resize', updateActive);
+      window.addEventListener('hashchange', updateActive);
+      updateActive();
+
+      // Menú desplegable de secciones en pantallas angostas
+      if (menu && toggle && menuPanel) {
+        toggle.addEventListener('click', () => {
+          if (!menuPanel.hidden) {
+            closeMenu();
+          } else {
+            menuPanel.hidden = false;
+            toggle.setAttribute('aria-expanded', 'true');
+            toggle.setAttribute('aria-label', 'Close sections menu');
+          }
+        });
+
+        document.addEventListener('click', (event) => {
+          if (!menuPanel.hidden && !menu.contains(event.target)) closeMenu();
+        });
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && !menuPanel.hidden) {
+            closeMenu();
+            toggle.focus();
+          }
+        });
+
+        const desktop = window.matchMedia('(min-width: 1280px)');
+        desktop.addEventListener('change', (event) => {
+          if (event.matches) closeMenu();
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>

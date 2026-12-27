@@ -27,18 +27,18 @@
   <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
   <meta name="theme-color" content="#ffffff">
   <link rel="preload" href="src/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="src/theme.js"></script>
   <link rel="stylesheet" href="dist/output.css">
 </head>
 <body class="antialiased background-index">
 
   <!-- Header simple -->
   <header class="absolute right-5 top-5 pl-5">
-    <nav class="flex items-center gap-1" aria-label="Principal">
-      <a href="./index.html" class="rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-white transition-all duration-300 hover:bg-stone-200">← Volver al inicio</a>
-      <a href="./contacto.html" class="rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-white transition-all duration-300 hover:bg-stone-200">Contacto</a>
-      <a class="inline-flex h-9 w-9 items-center justify-center rounded-lg transition-all duration-300 hover:bg-stone-200" href="https://www.linkedin.com/in/sbgnz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Sebastián González (se abre en una pestaña nueva)">
-        <img src="src/img/icons/linkedin-brand.svg" alt="" width="32" height="32" class="h-5 w-5" decoding="async">
-      </a>
+    <nav class="flex items-center gap-0.5 sm:gap-1" aria-label="Principal">
+      <a class="rounded-lg px-2 py-2 font-fragment-glare text-[15px] font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200 sm:text-lg" href="index.html"><span class="sm:hidden">← Inicio</span><span class="hidden sm:inline">← Volver al inicio</span></a>
+      <a class="hidden rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200 sm:inline" href="contacto.html">Contacto</a>
+      <a class="inline-flex h-9 w-9 items-center justify-center rounded-lg transition-all duration-300 hover:bg-stone-200" href="https://www.linkedin.com/in/sbgnz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Sebastián González (se abre en una pestaña nueva)"><img src="src/img/icons/linkedin-brand.svg" alt="" width="32" height="32" class="h-5 w-5" decoding="async"></a>
+      <button type="button" data-theme-toggle class="inline-flex h-9 w-9 items-center justify-center rounded-lg text-slate-900 transition-all duration-300 hover:bg-stone-200" aria-label="Cambiar tema"><svg class="theme-icon theme-icon-sun h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-icon theme-icon-moon h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
     </nav>
   </header>
 
@@ -188,6 +188,7 @@
 
   <!-- Navegación flotante de secciones -->
   <nav class="section-nav" aria-label="Secciones de la página">
+    <a href="#resumen">Resumen general</a>
     <a href="#desarrollo-ia">Desarrollo asistido por IA</a>
     <a href="#rol">Mi rol en el proyecto</a>
     <a href="#proyectos">Proyectos realizados</a>
@@ -262,8 +263,8 @@
 
       const updateActive = () => {
         if (!items.length) return;
-        const showLine = window.innerHeight * 0.35;
-        const switchLine = window.innerHeight * 0.8;
+        const showLine = window.innerHeight * 0.45;
+        const switchLine = window.innerHeight * 0.4;
         const isVisible = trigger ? trigger.getBoundingClientRect().top <= showLine : false;
 
         nav.classList.toggle('is-visible', isVisible);

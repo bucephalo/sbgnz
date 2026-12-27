@@ -1,12 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.sbgnz.cl/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.sbgnz.cl/contacto.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.sbgnz.cl/ionix-payments.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.sbgnz.cl/agendika.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.sbgnz.cl/profesores-apoderados.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.sbgnz.cl/interclinicas.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.sbgnz.cl/micopiloto.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.sbgnz.cl/telxatradios.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.sbgnz.cl/isiapps.html</loc><lastmod>2026-12-19</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.sbgnz.cl/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/"/></url>
+  <url><loc>https://www.sbgnz.cl/en/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/"/></url>
+  <url><loc>https://www.sbgnz.cl/contacto.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/contacto.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/contact.html"/></url>
+  <url><loc>https://www.sbgnz.cl/en/contact.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/contacto.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/contact.html"/></url>
+  <url><loc>https://www.sbgnz.cl/ionix-payments.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/ionix-payments.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/ionix-payments.html"/></url>
+  <url><loc>https://www.sbgnz.cl/en/ionix-payments.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/ionix-payments.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/ionix-payments.html"/></url>
+  <url><loc>https://www.sbgnz.cl/agendika.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/agendika.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/agendika.html"/></url>
+  <url><loc>https://www.sbgnz.cl/en/agendika.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/agendika.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/agendika.html"/></url>
+  <url><loc>https://www.sbgnz.cl/profesores-apoderados.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/profesores-apoderados.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/profesores-apoderados.html"/></url>
+  <url><loc>https://www.sbgnz.cl/en/profesores-apoderados.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/profesores-apoderados.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/profesores-apoderados.html"/></url>
+  <url><loc>https://www.sbgnz.cl/interclinicas.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/interclinicas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/interclinicas.html"/></url>
+  <url><loc>https://www.sbgnz.cl/en/interclinicas.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/interclinicas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/interclinicas.html"/></url>
+  <url><loc>https://www.sbgnz.cl/micopiloto.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/micopiloto.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/micopiloto.html"/></url>
+  <url><loc>https://www.sbgnz.cl/en/micopiloto.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/micopiloto.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/micopiloto.html"/></url>
+  <url><loc>https://www.sbgnz.cl/telxatradios.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/telxatradios.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/telxatradios.html"/></url>
+  <url><loc>https://www.sbgnz.cl/en/telxatradios.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/telxatradios.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/telxatradios.html"/></url>
+  <url><loc>https://www.sbgnz.cl/isiapps.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/isiapps.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/isiapps.html"/></url>
+  <url><loc>https://www.sbgnz.cl/en/isiapps.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.sbgnz.cl/isiapps.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.sbgnz.cl/en/isiapps.html"/></url>
 </urlset>

@@ -27,6 +27,7 @@
   <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
   <meta name="theme-color" content="#ffffff">
   <link rel="preload" href="src/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="src/theme.js"></script>
   <link rel="stylesheet" href="dist/output.css">
 </head>
 
@@ -34,12 +35,11 @@
   
   <!-- !Header -->
   <header class="absolute right-5 top-5 pl-5">
-    <nav class="flex items-center gap-1" aria-label="Principal">
-      <a class="rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-white transition-all duration-300 hover:bg-stone-200" href="./index.html" aria-current="page">Inicio</a>
-      <a class="rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-white transition-all duration-300 hover:bg-stone-200" href="./contacto.html">Contacto</a>
-      <a class="inline-flex h-9 w-9 items-center justify-center rounded-lg transition-all duration-300 hover:bg-stone-200" href="https://www.linkedin.com/in/sbgnz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Sebastián González (se abre en una pestaña nueva)">
-        <img src="src/img/icons/linkedin-brand.svg" alt="" width="32" height="32" class="h-5 w-5" decoding="async">
-      </a>
+    <nav class="flex items-center gap-0.5 sm:gap-1" aria-label="Principal">
+      <a class="rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200" href="index.html" aria-current="page">Inicio</a>
+      <a class="rounded-lg px-2 py-2 font-fragment-glare text-lg font-bold text-slate-900 transition-all duration-300 hover:bg-stone-200" href="contacto.html">Contacto</a>
+      <a class="inline-flex h-9 w-9 items-center justify-center rounded-lg transition-all duration-300 hover:bg-stone-200" href="https://www.linkedin.com/in/sbgnz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Sebastián González (se abre en una pestaña nueva)"><img src="src/img/icons/linkedin-brand.svg" alt="" width="32" height="32" class="h-5 w-5" decoding="async"></a>
+      <button type="button" data-theme-toggle class="inline-flex h-9 w-9 items-center justify-center rounded-lg text-slate-900 transition-all duration-300 hover:bg-stone-200" aria-label="Cambiar tema"><svg class="theme-icon theme-icon-sun h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-icon theme-icon-moon h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
     </nav>
   </header>
 
@@ -53,7 +53,7 @@
 
         <div class="w-full md:w-3/5">
           <div class="flex flex-col items-start gap-5 md:flex-row md:items-center md:gap-6">
-            <div class="shrink-0 rounded-full border border-slate-200 bg-white p-1 shadow-lg shadow-slate-900/10">
+            <div class="shrink-0 rounded-full border border-slate-200 bg-white p-1 shadow-lg shadow-black/20">
               <img
                 src="src/img/avatar-2.JPG"
                 class="h-20 w-20 rounded-full object-cover md:h-24 md:w-24"
@@ -105,7 +105,7 @@
 
       </div>
 
-      <section class="mt-16 border-t border-slate-200 pt-8" aria-label="Cómo trabajo">
+      <section id="como-trabajo" class="mt-16 border-t border-slate-200 pt-8" aria-label="Cómo trabajo">
         <h2 class="text-[11px] uppercase tracking-[0.14em] text-slate-500">Cómo trabajo</h2>
 
         <dl class="mt-6 divide-y divide-slate-200 border-b border-slate-200">
@@ -156,7 +156,7 @@
   <div id="casos-de-estudio" class="mt-24 flex justify-center px-5">
     <div class="container max-w-4xl">
 
-      <div class="max-w-3xl">
+      <div id="proyectos-relevantes" class="max-w-3xl">
         <h2 class="text-slate-800 font-semibold text-2xl md:text-4xl block w-full mb-2">Proyectos relevantes</h2>
         <p class="text-slate-600 mt-3 leading-relaxed">
           Selección de casos de estudio en fintech, salud, educación y agendamiento. Cada caso resume el contexto, el rol y el estado actual del proyecto.
@@ -228,12 +228,12 @@
             </a>
       </div>
 
-      <section class="mt-16 md:mt-20" aria-labelledby="otros-proyectos">
-        <h3 id="otros-proyectos" class="text-[11px] uppercase tracking-[0.14em] text-slate-500">Otros proyectos</h3>
+      <section id="otros-proyectos" class="mt-16 md:mt-20" aria-labelledby="otros-proyectos-titulo">
+        <h3 id="otros-proyectos-titulo" class="text-[11px] uppercase tracking-[0.14em] text-slate-500">Otros proyectos</h3>
         <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
             <a id="caso-isiapps" href="./isiapps.html" class="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 hover:border-slate-300 transition-colors duration-200">
               <div class="mb-5 flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-xl bg-slate-50 p-3 ring-1 ring-inset ring-slate-200/70">
-                <img src="src/img/isiapps/isiapps-logo.svg" alt="isiapps - Startup propia" class="h-full w-full object-contain" width="48" height="48" loading="lazy" decoding="async">
+                <img src="src/img/isiapps/isiapps-logo.svg" alt="isiapps - Startup propia" class="h-24 w-auto object-contain" width="48" height="48" loading="lazy" decoding="async">
               </div>
               <div class="flex flex-wrap items-center gap-2">
                 <span class="text-[10px] uppercase tracking-wider font-medium text-slate-500">Startup propia · 2021-presente</span>
@@ -305,9 +305,7 @@
   <footer class="mt-20 flex justify-center px-5">
     <div class="container max-w-4xl border-t border-slate-200 py-8">
       <p class="text-xs leading-relaxed text-slate-500">
-        Diseñado y construido con HTML, CSS, Tailwind y JavaScript
-        <span class="mx-1 text-slate-300">·</span>
-        <a href="https://github.com/bucephalo/sbgnz" class="underline decoration-slate-300 underline-offset-2 transition-colors hover:text-slate-800">Código en GitHub</a>
+        Diseñado y construido con OpenCode, DeepSeek, HTML, CSS, Tailwind y JavaScript
         <span class="mx-1 text-slate-300">·</span>
         © 2026 Sebastián González
       </p>
@@ -316,7 +314,7 @@
 
 
   <!-- Botón Volver arriba -->
-  <button id="scroll-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-white text-slate-800 border border-slate-300 rounded-full flex items-center justify-center shadow-lg shadow-slate-900/10 opacity-0 translate-y-20 transition-all duration-300 ease-in-out hover:bg-slate-100 hover:scale-110 z-50" aria-label="Volver arriba">
+  <button id="scroll-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-white text-slate-800 border border-slate-300 rounded-full flex items-center justify-center shadow-lg shadow-black/20 opacity-0 translate-y-20 transition-all duration-300 ease-in-out hover:bg-slate-100 hover:scale-110 z-50" aria-label="Volver arriba">
     <svg class="w-5 h-5" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2 160 448c0 17.7 14.3 32 32 32s32-14.3 32-32l0-306.7L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></svg>
     <span class="sr-only">Volver arriba</span>
   </button>
@@ -362,19 +360,15 @@
   </script>
 
   <!-- Navegación flotante de casos de estudio -->
-  <nav class="section-nav" aria-label="Casos de estudio" data-nav-trigger="#casos-de-estudio">
-    <a href="#caso-ionix">Ionix Payments</a>
-    <a href="#caso-masterkey">Masterkey</a>
-    <a href="#caso-micopiloto">Micopiloto APP</a>
-    <a href="#caso-isiapps">isiapps</a>
-    <a href="#caso-telxat">Telxat Radios</a>
-    <a href="#caso-agendika">Agéndika</a>
-    <a href="#caso-profesores">Profesores y Apoderados</a>
+  <nav class="section-nav" aria-label="Secciones de la página" data-nav-trigger="#como-trabajo">
+    <a href="#como-trabajo">Cómo trabajo</a>
+    <a href="#proyectos-relevantes">Proyectos relevantes</a>
+    <a href="#otros-proyectos">Otros proyectos</a>
   </nav>
 
   <!-- Menú de secciones para pantallas angostas -->
   <div class="section-menu section-menu-offset">
-    <nav id="section-menu-panel" class="section-menu-panel" aria-label="Casos de estudio" hidden></nav>
+    <nav id="section-menu-panel" class="section-menu-panel" aria-label="Secciones de la página" hidden></nav>
     <button type="button" class="section-menu-toggle" aria-expanded="false" aria-controls="section-menu-panel" aria-label="Abrir menú de secciones">
       <span>Secciones</span>
       <span class="section-menu-icon" aria-hidden="true">
@@ -440,8 +434,8 @@
 
       const updateActive = () => {
         if (!items.length) return;
-        const showLine = window.innerHeight * 0.35;
-        const switchLine = window.innerHeight * 0.8;
+        const showLine = window.innerHeight * 0.45;
+        const switchLine = window.innerHeight * 0.4;
         const isVisible = trigger ? trigger.getBoundingClientRect().top <= showLine : false;
 
         nav.classList.toggle('is-visible', isVisible);

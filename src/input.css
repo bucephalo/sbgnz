@@ -10,18 +10,103 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Paleta del tema claro (valores de Tailwind) y del tema oscuro. */
+:root {
+  color-scheme: light;
+  --c-white: 255 255 255;
+  --c-slate-50: 248 250 252;
+  --c-slate-100: 241 245 249;
+  --c-slate-200: 226 232 240;
+  --c-slate-300: 203 213 225;
+  --c-slate-400: 148 163 184;
+  --c-slate-500: 100 116 139;
+  --c-slate-600: 71 85 105;
+  --c-slate-700: 51 65 85;
+  --c-slate-800: 30 41 59;
+  --c-slate-900: 15 23 42;
+  --c-slate-950: 2 6 23;
+  --c-stone-200: 231 229 228;
+  --c-orange-50: 255 247 237;
+  --c-orange-100: 255 237 213;
+  --c-orange-600: 234 88 12;
+  --c-orange-700: 194 65 12;
+  --c-orange-800: 154 52 18;
+  --c-amber-50: 255 251 235;
+  --c-amber-100: 254 243 199;
+  --c-amber-200: 253 230 138;
+  --c-amber-500: 245 158 11;
+  --c-amber-800: 146 64 14;
+  --c-red-700: 185 28 28;
+  --c-emerald-500: 16 185 129;
+
+  --page-bg: #ffffff;
+  --ink: #111827;
+  --ui-muted: #64748b;
+  --ui-hover: #475569;
+  --ui-active: #1e293b;
+  --ui-panel-bg: #ffffff;
+  --ui-panel-border: #e2e8f0;
+  --ui-panel-border-hover: #cbd5e1;
+  --ui-panel-hover: #f8fafc;
+  --ui-toggle-bg: rgba(255, 255, 255, 0.92);
+  --ui-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.25);
+  --ui-toggle-shadow: 0 10px 25px -10px rgba(15, 23, 42, 0.25);
+  --ui-icon-bg: #1e293b;
+  --ui-icon-fg: #ffffff;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --c-white: 17 26 46;
+  --c-slate-50: 23 34 58;
+  --c-slate-100: 30 43 69;
+  --c-slate-200: 40 54 80;
+  --c-slate-300: 71 85 105;
+  --c-slate-400: 148 163 184;
+  --c-slate-500: 148 163 184;
+  --c-slate-600: 203 213 225;
+  --c-slate-700: 219 226 236;
+  --c-slate-800: 226 232 240;
+  --c-slate-900: 248 250 252;
+  --c-slate-950: 2 6 23;
+  --c-stone-200: 30 41 59;
+  --c-orange-50: 43 29 18;
+  --c-orange-100: 67 32 14;
+  --c-orange-600: 251 146 60;
+  --c-orange-700: 253 186 116;
+  --c-orange-800: 253 186 116;
+  --c-amber-50: 48 35 14;
+  --c-amber-100: 66 45 15;
+  --c-amber-200: 120 74 21;
+  --c-amber-500: 245 158 11;
+  --c-amber-800: 253 230 138;
+  --c-red-700: 248 113 113;
+  --c-emerald-500: 52 211 153;
+
+  --page-bg: #0b1120;
+  --ink: #f1f5f9;
+  --ui-muted: #94a3b8;
+  --ui-hover: #cbd5e1;
+  --ui-active: #f8fafc;
+  --ui-panel-bg: #111a2e;
+  --ui-panel-border: #263449;
+  --ui-panel-border-hover: #3b4b67;
+  --ui-panel-hover: rgba(255, 255, 255, 0.06);
+  --ui-toggle-bg: rgba(17, 26, 46, 0.92);
+  --ui-shadow: 0 20px 45px -15px rgba(0, 0, 0, 0.6);
+  --ui-toggle-shadow: 0 10px 25px -10px rgba(0, 0, 0, 0.5);
+  --ui-icon-bg: #f8fafc;
+  --ui-icon-fg: #0b1120;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 .background-index {
-    background-color: #ffffff;
-    color: #111827;
-    min-height: 100vh;
-}
-
-.background-index .text-white {
-    color: #111827;
+  background-color: var(--page-bg);
+  color: var(--ink);
+  min-height: 100vh;
 }
 
 body {
@@ -31,6 +116,32 @@ body {
 section[id],
 a[id^="caso-"] {
   scroll-margin-top: 2rem;
+}
+
+/* Selector de tema (sol / luna / sistema) */
+.theme-icon {
+  display: none;
+}
+
+html[data-theme="light"] .theme-icon-sun,
+html[data-theme="dark"] .theme-icon-moon,
+html:not([data-theme]) .theme-icon-sun {
+  display: block;
+}
+
+/* Ajustes de modo oscuro para piezas que no usan utilidades de Tailwind */
+html[data-theme="dark"] #hero-anim {
+  filter: invert(1);
+  mix-blend-mode: lighten;
+}
+
+html[data-theme="dark"] img[src$="mailbox.svg"],
+html[data-theme="dark"] img[src$="github-logo.svg"],
+html[data-theme="dark"] img[src$="linkedin-logo.svg"],
+html[data-theme="dark"] img[src$="cardholder.svg"],
+html[data-theme="dark"] img[src$="check-fat.svg"],
+html[data-theme="dark"] img[src$="chart-line-up.svg"] {
+  filter: invert(1);
 }
 
 /* Navegación flotante de secciones en páginas de caso */
@@ -77,7 +188,7 @@ a[id^="caso-"] {
   font-size: 0.75rem;
   line-height: 1.35;
   letter-spacing: 0.01em;
-  color: #64748b;
+  color: var(--ui-muted);
   transition: color 300ms ease;
 }
 
@@ -88,18 +199,18 @@ a[id^="caso-"] {
   top: 0.75rem;
   width: 0.75rem;
   height: 1px;
-  background-color: #1e293b;
+  background-color: var(--ui-active);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 300ms ease;
 }
 
 .section-nav a:hover {
-  color: #475569;
+  color: var(--ui-hover);
 }
 
 .section-nav a[aria-current="location"] {
-  color: #1e293b;
+  color: var(--ui-active);
   font-weight: 500;
 }
 
@@ -108,7 +219,7 @@ a[id^="caso-"] {
 }
 
 .section-nav a:focus-visible {
-  outline: 2px solid #1e293b;
+  outline: 2px solid var(--ui-active);
   outline-offset: 2px;
   border-radius: 2px;
 }
@@ -159,29 +270,29 @@ a[id^="caso-"] {
   align-items: center;
   gap: 0.625rem;
   padding: 0.375rem 0.375rem 0.375rem 1rem;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--ui-panel-border);
   border-radius: 9999px;
-  background-color: rgba(255, 255, 255, 0.92);
+  background-color: var(--ui-toggle-bg);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
-  color: #1e293b;
+  color: var(--ui-active);
   font-family: inherit;
   font-size: 0.8125rem;
   font-weight: 500;
   line-height: 1;
   cursor: pointer;
-  box-shadow: 0 10px 25px -10px rgba(15, 23, 42, 0.25);
+  box-shadow: var(--ui-toggle-shadow);
   transition: background-color 200ms ease, border-color 200ms ease;
 }
 
 .section-menu-toggle:hover {
-  background-color: #ffffff;
-  border-color: #cbd5e1;
+  background-color: var(--ui-panel-bg);
+  border-color: var(--ui-panel-border-hover);
 }
 
 .section-menu-toggle:focus-visible,
 .section-menu-panel a:focus-visible {
-  outline: 2px solid #1e293b;
+  outline: 2px solid var(--ui-active);
   outline-offset: 2px;
 }
 
@@ -192,8 +303,8 @@ a[id^="caso-"] {
   width: 1.75rem;
   height: 1.75rem;
   border-radius: 9999px;
-  background-color: #1e293b;
-  color: #ffffff;
+  background-color: var(--ui-icon-bg);
+  color: var(--ui-icon-fg);
   flex-shrink: 0;
 }
 
@@ -207,10 +318,10 @@ a[id^="caso-"] {
   max-height: min(60vh, 22rem);
   overflow-y: auto;
   padding: 0.5rem;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--ui-panel-border);
   border-radius: 1rem;
-  background-color: #ffffff;
-  box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.25);
+  background-color: var(--ui-panel-bg);
+  box-shadow: var(--ui-shadow);
 }
 
 .section-menu-panel[hidden] {
@@ -224,7 +335,7 @@ a[id^="caso-"] {
   border-radius: 0.5rem;
   font-size: 0.875rem;
   line-height: 1.35;
-  color: #64748b;
+  color: var(--ui-muted);
   transition: color 200ms ease, background-color 200ms ease;
 }
 
@@ -235,25 +346,23 @@ a[id^="caso-"] {
   top: 1.1rem;
   width: 0.5rem;
   height: 1px;
-  background-color: #1e293b;
+  background-color: var(--ui-active);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 300ms ease;
 }
 
 .section-menu-panel a:hover {
-  background-color: #f8fafc;
-  color: #1e293b;
+  background-color: var(--ui-panel-hover);
+  color: var(--ui-active);
 }
 
 .section-menu-panel a[aria-current="location"] {
-  color: #1e293b;
+  color: var(--ui-active);
   font-weight: 500;
-  background-color: #f8fafc;
+  background-color: var(--ui-panel-hover);
 }
 
 .section-menu-panel a[aria-current="location"]::before {
   transform: scaleX(1);
 }
-
-
